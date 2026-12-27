@@ -1,3 +1,30 @@
 {
-  "version": "0.15.1"
+  "version": "0.15.1",
+  "downloads": {
+    "windows": {
+      "version": "0.15.1",
+      "file": "Famtrace_0.15.1_x64-setup.exe",
+      "size": 29098950
+    },
+    "mac": {
+      "version": "0.15.1",
+      "file": "Famtrace_0.15.1_universal.dmg",
+      "size": 77805231
+    },
+    "deb": {
+      "version": "0.15.1",
+      "file": "Famtrace_0.15.1_amd64.deb",
+      "size": 41977938
+    },
+    "rpm": {
+      "version": "0.15.1",
+      "file": "Famtrace-0.15.1-1.x86_64.rpm",
+      "size": 42000210
+    },
+    "appimage": {
+      "version": "0.15.1",
+      "file": "Famtrace_0.15.1_amd64.AppImage",
+      "size": 117017080
+    }
+  }
 }

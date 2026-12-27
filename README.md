@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/famtrace/famtrace/releases/latest"><b>⬇ Download</b></a>
+  <a href="https://famtrace.github.io/famtrace/#download"><b>⬇ Download</b></a>
   ·
   <a href="#english">English</a>
 </p>
@@ -70,7 +70,7 @@ Spätere Versionen bietet Famtrace selbst an (Einstellungen › Updates).
 
 ### Mac und Linux
 
-Ab der Version nach 0.13.0 gibt es Famtrace auch für Mac und Linux. Die Dateien liegen ebenfalls unter [Releases](https://github.com/famtrace/famtrace/releases/latest).
+Famtrace gibt es auch für Mac und Linux. Die Dateien liegen ebenfalls unter [Releases](https://github.com/famtrace/famtrace/releases/latest).
 
 - Mac mit Apple-Chip oder Intel: `Famtrace_<Version>_universal.dmg`. Auf Intel-Macs ist Famtrace noch nicht getestet.
 - Linux 64 Bit (x86), ab etwa Ubuntu 22.04 oder Debian 12:
@@ -118,8 +118,8 @@ Kontaktweg für Fehlerberichte und Wünsche: _folgt_
 > [!WARNING]
 > **Beta software.** Famtrace is still in development and you should expect bugs. Keep a backup of your data, such as a GEDCOM export from your current program, before importing or making larger changes.
 
-Famtrace is a local genealogy application for Windows (Mac and Linux from the
-version after 0.13.0). People, families,
+Famtrace is a local genealogy application for Windows, Mac and Linux.
+People, families,
 events, places, sources and media live in a single project file on your own
 computer – no account, no cloud, no subscription. It handles large trees
 with hundreds of thousands of people.
@@ -139,7 +139,7 @@ installer is not code-signed yet: *More info → Run anyway*.
 Requires Windows 10/11 (64-bit) and Microsoft Edge WebView2 (installed
 automatically if missing).
 
-**Mac and Linux:** available from the version after 0.13.0, on the same
+**Mac and Linux:** available on the same
 [Releases](https://github.com/famtrace/famtrace/releases/latest) page.
 
 - Mac with Apple silicon or Intel: `Famtrace_<version>_universal.dmg`. Not yet tested on Intel Macs.
