@@ -9,6 +9,7 @@ sidebar:
 
 | Tasten | Wirkung |
 | --- | --- |
+| F1 | [Hilfe](/famtrace/handbuch/erste-schritte/oberflaeche/#hilfe-neben-der-ansicht) öffnen und schließen |
 | Strg+K | Schnellwahl öffnen und schließen |
 | Alt + Pfeil links | Zurück |
 | Alt + Pfeil rechts | Vorwärts |
@@ -80,7 +81,7 @@ Ein eigenes Kürzel öffnet auf der Personen- oder Familienseite den Dialog zum 
 Dabei gilt:
 
 - Erlaubt sind Buchstaben und Ziffern zusammen mit Strg, Alt oder der Windows-Taste. Umschalt allein reicht nicht.
-- Die Funktionstasten F1 bis F4 und F6 bis F10 gehen auch allein.
+- Die Funktionstasten F2 bis F4 und F6 bis F10 gehen auch allein. F1 öffnet die Hilfe.
 - Strg und Alt zusammen sind nicht möglich.
 - Übliche Kürzel wie Strg+C, Strg+V oder Strg+Z sind belegt, ebenso Strg+0.
 - Verwenden Sie Strg+K nicht, damit öffnen Sie die Schnellwahl.

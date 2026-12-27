@@ -36,6 +36,10 @@ Im Nachfahrenbuch wählen Sie bei **Einträge für**, wer einen eigenen Eintrag 
 - **Adressen** zeigt die Straße hinter dem Ort und alle Wohnorte mit Adresse.
 - Unter **Register** wählen Sie Verzeichnisse für Familiennamen, Orte, Berufe und Quellen.
 
+## Zeichen und Abkürzungen
+
+Nach der Titelseite steht in PDF und Word die Seite **Zeichen und Abkürzungen**. Sie erklärt, was in Text, Tafeln und Registern vorkommt, auch wenn Sie nur die Tafeln wählen. In der Vorschau richtet sich die Seite nach den gezeigten ersten Seiten.
+
 ## Nummerierung verstehen
 
 Im Vorfahrenbuch gilt die Nummerierung nach Kekulé:

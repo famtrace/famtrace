@@ -44,7 +44,7 @@ Dann wurde beim Import der falsche Zeichensatz verwendet. Er legt fest, wie die 
 2. Importieren Sie die Datei erneut.
 3. Ändern Sie im Schritt **Datei** den **Zeichensatz**, bis die Vorschau stimmt.
 
-Sind nur wenige Stellen falsch, korrigieren Sie diese unter [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/) mit **Suchen und Ersetzen**.
+Stehen Zeichenfolgen wie „Ã¼“ oder „ÃŸ“ in Ihren Daten und wollen Sie den Import behalten, öffnen Sie [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/#zeichenfehler) und den Reiter **Zeichenfehler**. Andere falsche Stellen korrigieren Sie dort mit **Suchen und Ersetzen**.
 
 ## Medien werden nicht gefunden (Bilder fehlen)
 

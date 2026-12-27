@@ -41,6 +41,7 @@ export const chapters: Chapter[] = [
 			{ title: 'Alter eingeben', slug: 'alter' },
 			{ title: 'Namen', slug: 'namen' },
 			{ title: 'Genealogische Zeichen', slug: 'zeichen' },
+			{ title: 'Abkürzungen', slug: 'abkuerzungen' },
 		],
 	},
 	{

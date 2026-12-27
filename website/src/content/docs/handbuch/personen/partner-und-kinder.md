@@ -44,6 +44,8 @@ Klicken Sie bei Eltern oder Partner auf den kleinen Pfeil **Familie ansehen**. D
 
 Eine Familie können Sie auch unter **Familien** mit **+ Neue Familie** anlegen. Es öffnet sich ein Fenster. Nach dem **Speichern** sehen Sie die neue Familienseite.
 
+Die Suche in der Liste **Familien** findet eine Familie über jeden der beiden Partner. Sie können **Nachname, Vorname** oder **Vorname Nachname** eingeben, auch nur den Nachnamen oder den Vornamen.
+
 ### Zu einer anderen Ehe oder Partnerschaft wechseln
 
 Hat ein Partner weitere Familien, stehen unter seinem Namen kleine Knöpfe. Davor steht ⚭, wenn für die Familie eine Heirat eingetragen ist, sonst ⚯. Ist diese Ehe geschieden, steht ⚮ davor. Haben mehrere Knöpfe nacheinander dasselbe Zeichen, sehen Sie es nur einmal. Jeder trägt den Nachnamen des anderen Partners, ohne Nachnamen den Vornamen, bei mehreren Ehen steht davor die Nummer der Ehe. Ist der Partner nicht bekannt, steht dort **unbekannt**.

@@ -25,8 +25,8 @@ Neben dem Feld sitzt ein kleines „i“. Es zeigt Ihnen eine kurze Liste der Sc
 | `4 J. 3 M.`, `4 J. 3 Mon.` | 4 Jahre und 3 Monate |
 | `4J 3M 12T` | 4 Jahre, 3 Monate und 12 Tage |
 | `4 Jahre und 3 Monate` | 4 Jahre und 3 Monate |
-| `3 Wo.`, `3 Wochen` | 3 Wochen |
-| `5 Tg.`, `5 Tage` | 5 Tage |
+| `3 W.`, `3 Wo.`, `3 Wochen` | 3 Wochen |
+| `5 T.`, `5 Tg.`, `5 Tage` | 5 Tage |
 
 Eine Zahl ohne Einheit gilt als Jahre. Jede Einheit darf nur einmal vorkommen. Mehrere Angaben können Sie durch Leerzeichen, Komma, `und`, `u.` oder `&` trennen.
 
@@ -72,6 +72,6 @@ Angaben wie `ca. 4 J.`, `4,5 J.` oder `fast 4` erkennt Famtrace nicht als Alter.
 Famtrace speichert ein erkanntes Alter in der Schreibweise von GEDCOM, dem üblichen Austauschformat für Stammbaumdaten. Sobald Sie das Feld verlassen, sehen Sie es in der gewählten Form. Aus `4 jahre 3 monate` wird zum Beispiel „4 J. 3 M.“.
 
 1. Öffnen Sie **Einstellungen**, dann **Allgemein**.
-2. Wählen Sie bei **Schreibweise für das Alter** entweder **ausgeschrieben (4 J. 3 M.)** oder **GEDCOM (4y 3m)**.
+2. Wählen Sie bei **Schreibweise für das Alter** entweder **Kurzform (4 J. 3 M.)** oder **GEDCOM (4y 3m)**.
 
 GEDCOM 5.5.1 kennt keine Wochen. Beim [Export](/famtrace/handbuch/gedcom/export/) in dieses Format rechnet Famtrace Wochen in Tage um.

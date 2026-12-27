@@ -1,6 +1,6 @@
 ---
 title: Oberfläche und Schnellwahl
-description: So finden Sie sich mit Seitenleiste, Projektmenü, Übersicht, Zurück und Vorwärts, Schnellwahl und Rechtsklick-Menüs zurecht.
+description: So finden Sie sich mit Seitenleiste, Projektmenü, Hilfe, Übersicht, Zurück und Vorwärts, Schnellwahl und Rechtsklick-Menüs zurecht.
 sidebar:
   order: 3
 ---
@@ -39,10 +39,24 @@ Unter **Werkzeuge**:
 ### Unten in der Leiste
 
 - **Einstellungen** öffnet die Einstellungen.
-- Das Fragezeichen daneben öffnet dieses Handbuch in Ihrem Browser. Das Handbuch erreichen Sie auch vom Startbildschirm.
+- Das Fragezeichen daneben öffnet das ganze Handbuch in Ihrem Browser. Das Handbuch erreichen Sie auch vom Startbildschirm.
 - Darunter stehen die Versionsnummer und Ihr Lizenzstand, etwa **Freie Version**. Ein Klick auf den Lizenzstand öffnet die Einstellungen zur [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).
 
 Ist Ihnen die Schrift zu klein, ändern Sie die [Größe der Oberfläche](/famtrace/handbuch/einstellungen/allgemein/).
+
+## Hilfe neben der Ansicht
+
+Oben rechts über jeder Seite Ihres Projekts steht **Hilfe**. Ein Klick darauf oder die Taste F1 öffnet rechts die Seite dieses Handbuchs, die zur Ansicht passt. Das geht auch ohne Internet.
+
+- Wechseln Sie die Ansicht, wechselt die Hilfe mit.
+- Wählen Sie selbst eine Seite, über die Suche, einen Verweis oder **Alle Themen**, bleibt sie stehen. So können Sie einer Anleitung über mehrere Ansichten folgen. Ein Klick auf **Passend zu dieser Seite** führt zurück.
+- **Hilfe durchsuchen …** sucht im ganzen Handbuch.
+- Ein Klick auf ein Bild vergrößert es.
+- **Im Browser öffnen** zeigt die Seite im Online-Handbuch.
+
+Mit F1, mit dem Kreuz oder mit Esc, solange Sie in der Hilfe arbeiten, schließen Sie sie wieder. Auf dem Startbildschirm öffnet F1 das Handbuch im Browser.
+
+Die Hilfe gibt es nur auf Deutsch.
 
 ## Übersicht
 

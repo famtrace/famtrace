@@ -1,24 +1,39 @@
 ---
 title: Bereinigen
-description: So korrigieren Sie Schreibweisen, Ereignisarten und Angaben von Ereignissen in vielen Datensätzen auf einmal.
+description: So korrigieren Sie Schreibweisen, Zeichenfehler, Ereignisarten und Angaben von Ereignissen in vielen Datensätzen auf einmal.
 sidebar:
   order: 3
 ---
 
-Unter **Bereinigen** in der Seitenleiste ändern Sie viele Datensätze auf einmal. Sie haben vier Möglichkeiten: **Suchen und Ersetzen**, **Schreibweisen vereinheitlichen**, **Ereignisarten umstellen** und **Ereignisse bearbeiten**. Vor größeren Änderungen lohnt sich eine [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
+Unter **Bereinigen** in der Seitenleiste ändern Sie viele Datensätze auf einmal. Sie haben fünf Möglichkeiten: **Suchen und Ersetzen**, **Schreibweisen vereinheitlichen**, **Zeichenfehler**, **Ereignisarten umstellen** und **Ereignisse bearbeiten**. Vor größeren Änderungen lohnt sich eine [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
 
 ## Suchen und Ersetzen
 
 1. Geben Sie bei **Suchen nach** den alten Text ein.
 2. Geben Sie bei **Ersetzen durch** den neuen Text ein.
-3. Wählen Sie bei **Suchen in** die Bereiche: **Orte**, **Ortsangaben in Ereignissen**, **Namen**, **Quellen**, **Ereignistexte** und **Notizen**.
+3. Wählen Sie bei **Suchen in** die Bereiche: **Orte**, **Ortsangaben in Ereignissen**, **Namen**, **Ereignistexte**, **Adressen**, **Quellen**, **Medien**, **Register**, **Referenznummern** und **Notizen**.
 4. Sehen Sie sich die Treffer an. Jeder zeigt den Text vorher und nachher. Entfernen Sie den Haken, wo nichts geändert werden soll.
 5. Klicken Sie auf **… Treffer ersetzen**. Die Rückfrage zeigt, wie viele Treffer auf welche Felder entfallen.
 6. Bestätigen Sie mit **Ersetzen**. Bei vielen Treffern zeigt ein Balken den Fortschritt.
 
 Zur Suche gibt es **Ganzes Wort**, **Groß-/Kleinschreibung** und **Regulärer Ausdruck**. Ein regulärer Ausdruck ist eine Suchsprache mit Platzhaltern. Sie brauchen ihn normalerweise nicht.
 
-Manche Treffer sind gesperrt. Das passiert, wenn das Ergebnis leer wäre oder ein Ort danach so hieße wie ein vorhandener. Solche Orte führen Sie besser zusammen.
+Manche Treffer sind gesperrt. Das passiert, wenn das Ergebnis leer wäre oder ein Ort danach so hieße wie ein vorhandener. Dasselbe gilt für einen Registereintrag, der danach so hieße wie ein anderer im selben Register. Solche Orte und Einträge führen Sie besser zusammen.
+
+### Was die Bereiche durchsuchen
+
+- **Orte**: die Namen der Orte und ihre Namensvarianten.
+- **Ortsangaben in Ereignissen**: Ortsangaben, die mit keinem Ort verknüpft sind.
+- **Namen**: Vornamen, Nachnamen, Spitznamen, Namenspräfixe sowie Titelpräfixe und -suffixe, auch bei weiteren Namen.
+- **Ereignistexte**: Beschreibung, Ursache, frei eingegebene Art, Konfession und die Rolle bei Assoziationen.
+- **Adressen**: alle Zeilen der Adresse eines Ereignisses, auch Telefon, E-Mail, Fax und Webseite. **Adresse (Freitext)** wird nur durchsucht, wenn keine Adresszeile von der Straße bis zum Land ausgefüllt ist. Ändern Sie eine dieser Zeilen, entfällt ein älterer Freitext derselben Adresse. **Zurücknehmen** holt ihn wieder.
+- **Quellen**: Titel, Autor, Veröffentlichung und Archiv der Quellen sowie das **Zitat-Detail** der Quellenangaben.
+- **Medien**: die Titel. Dateinamen und Pfade bleiben unverändert.
+- **Register**: die Bezeichnung der Registereinträge. Eine Änderung gilt überall, wo der Eintrag verwendet wird.
+- **Referenznummern**: Nummer und Typ.
+- **Notizen**: alle Notizen und der **Vermerk zum fehlenden Partner**.
+
+Nicht durchsucht werden Datumsangaben, Altersangaben, Dateipfade und die Angaben unter **Weitere Felder**.
 
 :::caution[Leeres Feld bei Ersetzen durch]
 Lassen Sie **Ersetzen durch** leer, wird der gesuchte Text gelöscht.
@@ -37,6 +52,17 @@ Famtrace sammelt Werte, die sich nur in Umlauten, Großschreibung oder Leerzeich
 Bei Namen können Sie **Klang ähnlich** zuschalten. Prüfen Sie diese Gruppen besonders gut. **Alte Schreibweise als Namensvariante behalten** ist bei Namen angehakt. So bleibt die Schreibung aus der Quelle erhalten.
 
 Mit **Gruppe ignorieren** blenden Sie eine Gruppe aus. Das gilt nur, bis Sie die Ansicht wechseln.
+
+## Zeichenfehler
+
+Wurde eine Datei beim Import mit dem falschen Zeichensatz gelesen, steht etwa „StraÃŸe“ statt „Straße“ in Ihren Daten. Hier zeigt Famtrace solche Texte, ohne dass Sie etwas eingeben müssen. Durchsucht werden dieselben Felder wie bei **Suchen und Ersetzen**.
+
+1. Klicken Sie auf den Reiter **Zeichenfehler**. Die Liste wird geladen.
+2. Sehen Sie sich die Treffer an. Jeder zeigt den Text vorher und nachher. Entfernen Sie den Haken, wo nichts geändert werden soll.
+3. Klicken Sie auf **… Texte korrigieren**.
+4. Bestätigen Sie mit **Korrigieren**.
+
+Korrigiert werden nur die fehlerhaften Zeichen. Richtige Umlaute im selben Text bleiben, wie sie sind. Heißt ein Ort oder ein Registereintrag nach der Korrektur wie ein vorhandener, ist der Treffer gesperrt. Führen Sie beide besser zusammen. Ein Lauf lässt sich wie jeder andere [zurücknehmen](#änderungen-zurücknehmen). Findet Famtrace nichts, steht dort **Keine Zeichenfehler gefunden**. In einem schreibgeschützten Projekt sehen Sie die Treffer nur.
 
 ## Ereignisarten umstellen
 
@@ -85,7 +111,7 @@ Das Datum selbst können Sie hier nicht ändern. Ohne Bedingung trifft die Ände
 
 ## Änderungen zurücknehmen
 
-Direkt nach dem Ersetzen, Vereinheitlichen, Umstellen oder Ändern erscheint **Zurücknehmen**. Später gehen Sie so vor:
+Direkt nach dem Ersetzen, Vereinheitlichen, Korrigieren, Umstellen oder Ändern erscheint **Zurücknehmen**. Später gehen Sie so vor:
 
 1. Klicken Sie oben auf **Frühere Läufe**.
 2. Klicken Sie beim gewünschten Lauf auf **Zurücknehmen** und bestätigen Sie.

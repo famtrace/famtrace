@@ -27,6 +27,10 @@ Bei **Darstellung** wählen Sie **Nach Haushalten** oder **Tabelle**. **Nach Hau
 
 Unter **Angaben** schalten Sie einzeln ein oder aus: Beruf, Konfession, Geburtsort mit Kreis und Land, Staatsangehörigkeit, Heirat, Ausweisnummer, Tod, Eltern und den Zeitraum **Gemeldet (von – bis)**. Bis auf den Zeitraum ist alles eingeschaltet.
 
+## Zeichen und Abkürzungen
+
+Nach der Titelseite steht in PDF und Word die Seite **Zeichen und Abkürzungen**. Sie erklärt die Zeichen und Abkürzungen, die im Dokument vorkommen, zum Beispiel ∗, ⚭, „geb.“, „Nr.“, „Staatsang.“ und „Ausweis-Nr.“.
+
 ## Datenschutz
 
 Für **Lebende Personen** und **Kürzlich Verstorbene** wählen Sie **Weglassen** oder **Vollständig**. Vorgewählt ist jeweils **Weglassen**. Weggelassene Personen erscheinen auch nicht als Angehörige.

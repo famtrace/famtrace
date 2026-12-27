@@ -7,7 +7,7 @@ sidebar:
 
 Sie öffnen die **Einstellungen** unten in der Seitenleiste oder auf dem Startbildschirm. Änderungen wirken sofort.
 
-Auf dem Startbildschirm sehen Sie nur **Allgemein**, **Aussehen**, **Updates** und **Lizenz**. Die übrigen Bereiche erscheinen, sobald ein Projekt geöffnet ist.
+Auf dem Startbildschirm sehen Sie nur **Allgemein**, **Aussehen**, **Bedienungshilfen**, **Updates** und **Lizenz**. Die übrigen Bereiche erscheinen, sobald ein Projekt geöffnet ist.
 
 ![Fenster Einstellungen mit den Bereichen links und dem Bereich Allgemein rechts](../../../../assets/handbook/einstellungen.png)
 
@@ -16,16 +16,25 @@ Auf dem Startbildschirm sehen Sie nur **Allgemein**, **Aussehen**, **Updates** u
 - **Sprache**: **Systemsprache** folgt der Sprache Ihres Betriebssystems. Zur Wahl stehen Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch für Portugal und Brasilien. Die mit „Beta“ markierten Sprachen sind noch nicht endgültig geprüft.
 - **Datumsformat**: Wie Daten angezeigt werden. Beachten Sie den Hinweis zu Schrägstrichen unter [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/).
 - **GEDCOM-Kurzformen für unscharfe Daten**: zeigt zum Beispiel „ABT 1900“ statt „etwa 1900“. GEDCOM ist das Austauschformat für Stammbaumdaten.
-- **Schreibweise für das Alter**: ausgeschrieben oder als GEDCOM-Kürzel, siehe [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
+- **Schreibweise für das Alter**: Kurzform wie „4 J.“ oder als GEDCOM-Kürzel, siehe [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
 - **Genealogische Zeichen**: **Nach Sprache** oder **Immer ∗ † ⚭**, siehe [Genealogische Zeichen](/famtrace/handbuch/schreibweisen/zeichen/).
 
-## Schrift größer, dunkles Design und Farben (Aussehen)
+## Dunkles Design und Farben (Aussehen)
+
+Unter **Farbschema** wählen Sie **Wie im System**, **Hell** oder **Dunkel**. Als **Akzentfarbe** gibt es **Grün**, **Terrakotta** und **Indigo**.
+
+## Leichter lesen und bedienen (Bedienungshilfen)
 
 Unter **Größe der Oberfläche** wählen Sie einen Wert von 80 % bis 150 %. Schrift, Symbole und Abstände werden im ganzen Programm größer oder kleiner. Ihre Wahl bleibt nach einem Neustart erhalten.
 
 Das geht auch mit der Tastatur: Strg und + vergrößert, Strg und − verkleinert, Strg und 0 stellt 100 % wieder her.
 
-Unter **Farbschema** wählen Sie **Wie im System**, **Hell** oder **Dunkel**. Als **Akzentfarbe** gibt es **Grün**, **Terrakotta** und **Indigo**.
+Unter **Breite der Scrollbalken** wählen Sie **Normal**, **Breit** oder **Sehr breit**. Breite Scrollbalken lassen sich leichter mit der Maus greifen und ziehen. Unter Windows stehen dann an beiden Enden Pfeile zum schrittweisen Blättern.
+
+Darunter finden Sie zwei Schalter. Sie sind anfangs ausgeschaltet.
+
+- **Schaltflächen immer anzeigen**: Aktionen wie Bearbeiten und Löschen sind immer sichtbar und nicht erst, wenn die Maus darüber steht.
+- **Starker Kontrast**: Texte werden dunkler und Rahmen deutlicher. Im dunklen Design werden sie heller.
 
 ## Spalten der Personenliste
 

@@ -30,6 +30,10 @@ War ein Partner mehrfach verheiratet oder hatte er weitere Partnerschaften, steh
 
 War ein Partner mindestens zweimal verheiratet, steht vor der Heirat dieser Familie auch ihre Nummer, zum Beispiel II. Bei II/I gilt die erste Zahl für den Mann und die zweite für die Frau.
 
+## Zeichen und Abkürzungen
+
+Am Fuß des Blatts steht der Abschnitt **Zeichen und Abkürzungen**. Er erklärt nur, was auf diesem Blatt vorkommt.
+
 ## Altersangaben und Adressen anzeigen
 
 Beide Einstellungen stehen links neben dem Blatt.
