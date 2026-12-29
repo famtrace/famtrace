@@ -28,6 +28,10 @@ Die Handbuchseiten (`src/content/docs/handbuch/`), ihre Bilder
 muss auch dort nachgezogen werden, sonst geht sie beim nächsten Release
 verloren.
 
+`release.json` enthält neben der Version auch die Dateien der Download-Knöpfe
+auf der Startseite (`downloads`). Jeder Release aktualisiert sie. Gibt es für
+ein System noch keine neue Datei, bleibt der Link auf die ältere bestehen.
+
 Neue Handbuchseiten werden ebenfalls im App-Repo angelegt. Interne Links
 enthalten den Basispfad, zum Beispiel `/famtrace/handbuch/gedcom/import/`.
 

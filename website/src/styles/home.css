@@ -406,6 +406,23 @@ td {
 .download .button {
 	margin-block: 0.75rem 1.75rem;
 }
+/* Download-Knöpfe: gleich breit, Version und Größe in der zweiten Zeile. */
+.download .file {
+	display: block;
+	max-width: 24rem;
+	margin-block: 0 0.75rem;
+}
+.download p + .file {
+	margin-top: 0.25rem;
+}
+.file small {
+	display: block;
+	font-size: 0.85rem;
+	font-weight: 400;
+}
+.download p a {
+	color: var(--on-hero);
+}
 .download .note {
 	color: var(--on-hero-soft);
 	font-size: 0.95rem;
@@ -414,11 +431,8 @@ td {
 	margin-top: 0;
 }
 .download p + h3,
-.download ul + h3 {
+.download .file + h3 {
 	margin-top: 2rem;
-}
-.download ul {
-	padding-left: 1.2rem;
 }
 code {
 	font-size: 0.875em;
@@ -486,6 +500,9 @@ footer {
 	}
 	.actions .button {
 		width: 100%;
+	}
+	.download .file {
+		max-width: none;
 	}
 	.life dl > div {
 		grid-template-columns: 1fr;
