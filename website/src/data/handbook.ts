@@ -59,6 +59,7 @@ export const chapters: Chapter[] = [
 		dir: 'gedcom',
 		topics: [
 			{ title: 'Datei importieren', slug: 'import' },
+			{ title: 'Prüfungen und Zuordnungen', slug: 'import-entscheidungen' },
 			{ title: 'Datei erneut importieren', slug: 'erneut-importieren' },
 			{ title: 'Exportieren', slug: 'export' },
 		],
@@ -69,8 +70,10 @@ export const chapters: Chapter[] = [
 		topics: [
 			{ title: 'Prüfungen', slug: 'pruefungen' },
 			{ title: 'Dubletten zusammenführen', slug: 'dubletten' },
+			{ title: 'Projekte zusammenführen', slug: 'projekte-zusammenfuehren' },
 			{ title: 'Bereinigen', slug: 'bereinigen' },
 			{ title: 'Verlauf', slug: 'verlauf' },
+			{ title: 'Papierkorb', slug: 'papierkorb' },
 		],
 	},
 	{
@@ -78,10 +81,12 @@ export const chapters: Chapter[] = [
 		dir: 'ausgabe',
 		topics: [
 			{ title: 'Stammbaum und Fächer', slug: 'stammbaum' },
+			{ title: 'Personenbericht', slug: 'personenbericht' },
 			{ title: 'Familiengruppenblatt', slug: 'familienblatt' },
 			{ title: 'Vorfahren- und Nachfahrenbuch', slug: 'vorfahren-und-nachfahrenbuch' },
 			{ title: 'Ortsfamilienbuch', slug: 'ortsfamilienbuch' },
 			{ title: 'Melderegister', slug: 'melderegister' },
+			{ title: 'Autor in Berichten angeben', slug: 'autor' },
 		],
 	},
 	{

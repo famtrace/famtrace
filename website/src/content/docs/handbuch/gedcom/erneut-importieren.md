@@ -2,7 +2,7 @@
 title: Datei erneut importieren
 description: So übernehmen Sie eine neuere GEDCOM-Datei, ohne Ihre eigenen Änderungen in Famtrace zu verlieren.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 Sie pflegen Ihren Stammbaum noch in einem anderen Programm oder haben eine neuere Fassung bekommen? Dann können Sie die Datei noch einmal importieren. Famtrace legt dabei nicht alles doppelt an, sondern gleicht die neue Datei mit dem früheren Import ab.
@@ -15,10 +15,10 @@ Sie pflegen Ihren Stammbaum noch in einem anderen Programm oder haben eine neuer
 
 Famtrace vergleicht die Personen der Datei mit Ihren früheren Importen. Es achtet vor allem auf die Kennungen. Das sind die Nummern, unter denen Personen in der Datei geführt werden. Auch das Ursprungsprogramm und der Dateiname zählen ein wenig.
 
-- Steht dort **Erkannt als Aktualisierung von „…“**, gleicht Famtrace ab.
-- Fehlt diese Zeile, behandelt Famtrace die Datei als neuen Import. Personen, die es schon gibt, ordnen Sie dann im Schritt **Abgleichen** zu, siehe [Datei importieren](/famtrace/handbuch/gedcom/import/).
+- Steht dort **Neue Fassung eines früheren Imports**, gleicht Famtrace ab.
+- Fehlt diese Zeile, behandelt Famtrace die Datei als neuen Import. Personen, die es schon gibt, ordnen Sie dann im Schritt **Personen vergleichen** zu, siehe [Datei importieren](/famtrace/handbuch/gedcom/import/).
 
-Die weiteren Schritte sind dieselben wie beim ersten Import. Die Übersicht der Medien im Schritt **Prüfen** gibt es beim Abgleich nicht.
+Die weiteren Schritte sind dieselben wie beim ersten Import. Die Frage nach fehlenden Bildern im Schritt **Angaben prüfen** gibt es beim Abgleich nicht.
 
 :::caution[Ohne Rückfrage, wenn nichts zu entscheiden ist]
 Widerspricht sich nichts und gibt es keine Hinweise, wendet Famtrace den Abgleich sofort an. Sie können ihn danach noch [zurücknehmen](#import-zurücknehmen).
@@ -31,11 +31,12 @@ Famtrace merkt sich, was beim letzten Import in der Datei stand. So kann es unte
 - Nur die Datei hat etwas geändert: Die Änderung wird übernommen. Das gilt auch für neue und entfernte Ereignisse.
 - Nur Sie haben etwas geändert: Ihre Angabe bleibt.
 - Neue Personen, Familien und Quellen werden angelegt.
+- Quellenangaben und Notizen an Namen, die ein früherer Import noch nicht übernommen hat, werden ergänzt. Das gilt auch für weitere Angaben am Namen, die Famtrace nur für den Export aufbewahrt. Rufnamen (`_RUFNAME`) werden ebenso ergänzt.
 - Von Ihnen gelöschte Datensätze bleiben gelöscht, solange die Datei sie nicht geändert hat.
 
 ## Wann fragt Famtrace nach?
 
-Im Schritt **Abgleichen** erscheinen nur Angaben, die Sie entscheiden müssen. Das ist vor allem in diesen Fällen so:
+Es erscheinen nur Angaben, die Sie entscheiden müssen. Das ist vor allem in diesen Fällen so:
 
 - Sie und die Datei haben dieselbe Angabe unterschiedlich geändert.
 - Die Datei hat ein Ereignis entfernt, das Sie geändert haben.
@@ -45,17 +46,19 @@ Im Schritt **Abgleichen** erscheinen nur Angaben, die Sie entscheiden müssen. D
 
 ## Abweichungen entscheiden
 
-Sie sehen einen Datensatz nach dem anderen. Links unter **Aktuell in Famtrace** steht Ihr Stand, rechts unter **Neu aus der Datei** der Stand der Datei.
+Sie sehen einen Eintrag nach dem anderen, zum Beispiel eine Person. Famtrace fragt: **Welche Angabe soll gelten?**
 
-1. Wählen Sie in jeder Zeile **Aktuell** oder **Neu**. Bei manchen Zeilen gibt es auch **Beide**. Meist ist **Aktuell** schon vorgewählt, also prüfen Sie jede Zeile.
-2. Klicken Sie auf **Bestätigen und weiter**.
-3. Klicken Sie beim letzten Datensatz auf **Abgleich anwenden**.
+1. Wählen Sie die Angabe aus Ihrem Projekt oder die Angabe aus der Datei. Manchmal gibt es auch **Beide behalten**. Meist ist die Angabe aus Ihrem Projekt schon ausgewählt.
+2. Klicken Sie auf **Übernehmen und weiter**.
+3. Klicken Sie beim letzten Eintrag auf **Jetzt importieren**.
 
-Mit den Tasten A, N und B wählen Sie ebenfalls aus. Die Pfeiltasten wechseln Zeile und Datensatz. Unter **Für alle übrigen …** können Sie mit **Aktuell behalten** oder **Neu übernehmen** viele Zeilen auf einmal entscheiden. Manche Fälle müssen Sie trotzdem einzeln ansehen.
+Mit **Überall mein Projekt behalten** beantworten Sie alle offenen Fragen auf einmal. **Überall die Datei übernehmen** finden Sie unter **Weitere Möglichkeiten**. Manche Fälle müssen Sie trotzdem einzeln ansehen.
 
 Bleibt bei einem Datensatz etwas offen, wird dieser Datensatz gar nicht geändert. Famtrace hält ihn auch zurück, wenn dabei zum Beispiel Medien oder Beziehungen verloren gingen. Beim nächsten Abgleich erscheint er wieder.
 
 Unter **Hinweise und Vorschau** finden Sie Zahlen zum Abgleich und das Protokoll.
+
+Wird eine Ortsnotiz oder GOV-Kennung der Datei nicht übernommen, nennt das Protokoll den Ort, aber nicht den Wert. Das geschieht, wenn der Ort schon eine andere Angabe hat oder Sie ihn inzwischen umbenannt haben.
 
 :::caution[Datei neu nummeriert]
 Meldet Famtrace, die Datei scheine neu nummeriert zu sein, prüfen Sie zuerst, ob es wirklich die richtige Datei ist.
@@ -79,14 +82,16 @@ Nicht gefundene Dateien suchen Sie später in der Medienliste über **Medienordn
 Zurücknehmen können Sie den letzten Import. Das ist ein neuer Import, ein Abgleich oder das Entfernen eines früheren Imports.
 
 1. Klicken Sie oben links auf den Projektnamen und dann auf **GEDCOM-Import**.
-2. Klicken Sie unter **Letzter Import** auf **Zurücknehmen**.
-3. Bestätigen Sie mit **Zurücknehmen**.
+2. Klicken Sie unter **Letzter Import** auf **Rückgängig**.
+3. Bestätigen Sie mit **Rückgängig machen**.
 
 Es gibt nur diesen einen Schritt zurück.
 
-:::caution[Spätere Änderungen gehen verloren]
-Famtrace stellt den Stand von vor dem Import wieder her. Alles, was Sie seitdem bearbeitet haben, ist dann weg.
+:::caution[Spätere Änderungen]
+Famtrace stellt den Stand von vor dem Import wieder her. Alles, was Sie seitdem bearbeitet haben, ist danach nicht mehr im Projekt.
 :::
+
+Vorher sichert Famtrace den aktuellen Stand, ohne Mediendateien. Nach dem Zurücknehmen führt **Zur Sicherung** in der Meldung dorthin. Dort steht er als **Vor dem Zurücknehmen** und lässt sich [wiederherstellen](/famtrace/handbuch/einstellungen/sicherung/). Gelingt das Sichern nicht, etwa weil der Ordner nicht erreichbar ist, wird nichts zurückgenommen. Wählen Sie dann auf der Seite **Sicherung** einen anderen Ordner.
 
 ## Frühere Importe entfernen
 

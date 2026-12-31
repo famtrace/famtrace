@@ -42,9 +42,17 @@ Famtrace lehnt unmögliche Verbindungen ab. Niemand kann mit sich selbst verheir
 
 Klicken Sie bei Eltern oder Partner auf den kleinen Pfeil **Familie ansehen**. Die Familienseite zeigt das Paar, die **CHRONIK** mit den Ereignissen der Familie, die Kinder, Notizen, Quellen und Medien.
 
+Die Gruppen der Familienseite ordnen Sie mit dem Knopf **Seite anordnen** neben **Löschen** oder mit einem Rechtsklick auf eine Überschrift an. Sie ändern die Reihenfolge, verteilen die Gruppen auf zwei Spalten oder blenden sie aus. Die Gruppe mit dem Paar ist immer sichtbar. Die Anordnung gilt für alle Familien. Das funktioniert wie auf der Personenseite, siehe [Seite anordnen](/famtrace/handbuch/personen/person-bearbeiten/).
+
 Eine Familie können Sie auch unter **Familien** mit **+ Neue Familie** anlegen. Es öffnet sich ein Fenster. Nach dem **Speichern** sehen Sie die neue Familienseite.
 
 Die Suche in der Liste **Familien** findet eine Familie über jeden der beiden Partner. Sie können **Nachname, Vorname** oder **Vorname Nachname** eingeben, auch nur den Nachnamen oder den Vornamen.
+
+### Wer steht links, wer rechts?
+
+Der Mann steht links, die Frau rechts. Ändern Sie bei einem Partner das Geschlecht, ordnet Famtrace das Paar selbst neu. Das gilt auch, wenn das Geschlecht nur bei einem der beiden als männlich oder weiblich feststeht.
+
+Bei zwei Männern, zwei Frauen oder wenn bei beiden das Geschlecht **unbekannt** oder **divers** ist, bestimmen Sie die Plätze selbst. Klicken Sie zwischen den Partnern auf **Position tauschen**. Sie finden den Befehl auch mit einem Rechtsklick auf einen der Partner.
 
 ### Zu einer anderen Ehe oder Partnerschaft wechseln
 
@@ -88,6 +96,8 @@ Beides entfernt keine Person, wirkt aber verschieden.
 | **Verknüpfung aufheben** bei einem Kind | Nur dieses Kind gehört nicht mehr zur Familie. |
 | **Verknüpfung aufheben** bei einem Partner oder Elternteil | Sein Platz wird leer. Familie, Kinder und Ereignisse wie die Heirat bleiben. |
 | **Familie löschen** | Die ganze Familie verschwindet samt Heirat und anderen Familienereignissen. Partner und Kinder bleiben als Personen. |
+
+Eine gelöschte Familie kommt in den [Papierkorb](/famtrace/handbuch/datenqualitaet/papierkorb/).
 
 Die Symbole erscheinen, wenn Sie mit der Maus auf die Zeile zeigen. **Familie löschen** ist der Papierkorb beim Partner. Auf der Familienseite heißt der Knopf oben **Löschen**.
 

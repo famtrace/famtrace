@@ -13,8 +13,10 @@ sidebar:
 
 ## Famtrace herunterladen
 
-1. Öffnen Sie im Internetbrowser die Seite [github.com/famtrace/famtrace/releases/latest](https://github.com/famtrace/famtrace/releases/latest).
-2. Laden Sie die Datei für Ihr System herunter. Der Name beginnt mit `Famtrace`, danach steht die Versionsnummer.
+1. Öffnen Sie im Internetbrowser die Seite [famtrace.github.io/famtrace/#download](https://famtrace.github.io/famtrace/#download).
+2. Klicken Sie auf den Knopf für Ihr System. Bei Linux gibt es drei Knöpfe, je nach Ihrem Linux-System. Die Datei wird sofort heruntergeladen.
+
+Der Name der Datei beginnt mit `Famtrace`, darin steht auch die Versionsnummer.
 
 | System | Ende des Dateinamens |
 | --- | --- |

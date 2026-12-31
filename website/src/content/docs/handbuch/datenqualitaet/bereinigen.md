@@ -2,12 +2,22 @@
 title: Bereinigen
 description: So korrigieren Sie Schreibweisen, Zeichenfehler, Ereignisarten und Angaben von Ereignissen in vielen Datensätzen auf einmal.
 sidebar:
-  order: 3
+  order: 4
 ---
 
-Unter **Bereinigen** in der Seitenleiste ändern Sie viele Datensätze auf einmal. Sie haben fünf Möglichkeiten: **Suchen und Ersetzen**, **Schreibweisen vereinheitlichen**, **Zeichenfehler**, **Ereignisarten umstellen** und **Ereignisse bearbeiten**. Vor größeren Änderungen lohnt sich eine [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
+Unter **Bereinigen** in der Seitenleiste beheben Sie denselben Fehler an vielen Stellen auf einmal. Die Seite fragt **Was möchten Sie tun?** und bietet fünf Aufgaben an:
+
+- **Ein Wort überall ersetzen**
+- **Verschiedene Schreibweisen angleichen**
+- **Fehlerhafte Umlaute korrigieren**
+- **Eigene Ereignisse richtig einordnen**
+- **Viele Ereignisse auf einmal ändern**
+
+Ein Klick auf eine Zeile öffnet die Aufgabe. Mit **Alle Aufgaben** oben links kommen Sie zurück. Bei **Eigene Ereignisse richtig einordnen** steht nach kurzer Zeit, wie viele Vorschläge es gibt, oder **Nichts gefunden**. Darunter führt **Etwas rückgängig machen** zu den [früheren Änderungen](#änderungen-zurücknehmen). Vor größeren Änderungen lohnt sich eine [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
 
 ## Suchen und Ersetzen
+
+Wählen Sie **Ein Wort überall ersetzen**.
 
 1. Geben Sie bei **Suchen nach** den alten Text ein.
 2. Geben Sie bei **Ersetzen durch** den neuen Text ein.
@@ -26,7 +36,7 @@ Manche Treffer sind gesperrt. Das passiert, wenn das Ergebnis leer wäre oder ei
 - **Ortsangaben in Ereignissen**: Ortsangaben, die mit keinem Ort verknüpft sind.
 - **Namen**: Vornamen, Nachnamen, Spitznamen, Namenspräfixe sowie Titelpräfixe und -suffixe, auch bei weiteren Namen.
 - **Ereignistexte**: Beschreibung, Ursache, frei eingegebene Art, Konfession und die Rolle bei Assoziationen.
-- **Adressen**: alle Zeilen der Adresse eines Ereignisses, auch Telefon, E-Mail, Fax und Webseite. **Adresse (Freitext)** wird nur durchsucht, wenn keine Adresszeile von der Straße bis zum Land ausgefüllt ist. Ändern Sie eine dieser Zeilen, entfällt ein älterer Freitext derselben Adresse. **Zurücknehmen** holt ihn wieder.
+- **Adressen**: alle Zeilen der Adresse eines Ereignisses, auch Telefon, E-Mail, Fax und Webseite. **Adresse (Freitext)** wird nur durchsucht, wenn keine Adresszeile von der Straße bis zum Land ausgefüllt ist. Ändern Sie eine dieser Zeilen, entfällt ein älterer Freitext derselben Adresse. **Rückgängig** holt ihn wieder.
 - **Quellen**: Titel, Autor, Veröffentlichung und Archiv der Quellen sowie das **Zitat-Detail** der Quellenangaben.
 - **Medien**: die Titel. Dateinamen und Pfade bleiben unverändert.
 - **Register**: die Bezeichnung der Registereinträge. Eine Änderung gilt überall, wo der Eintrag verwendet wird.
@@ -41,7 +51,7 @@ Lassen Sie **Ersetzen durch** leer, wird der gesuchte Text gelöscht.
 
 ## Schreibweisen vereinheitlichen
 
-Famtrace sammelt Werte, die sich nur in Umlauten, Großschreibung oder Leerzeichen unterscheiden.
+Wählen Sie **Verschiedene Schreibweisen angleichen**. Famtrace sammelt Werte, die sich nur in Umlauten, Großschreibung oder Leerzeichen unterscheiden.
 
 1. Wählen Sie das Feld: **Nachname**, **Vorname**, **Ortsangabe (Freitext)** oder **Archiv der Quelle**.
 2. Wählen Sie links eine Gruppe.
@@ -57,7 +67,7 @@ Mit **Gruppe ignorieren** blenden Sie eine Gruppe aus. Das gilt nur, bis Sie die
 
 Wurde eine Datei beim Import mit dem falschen Zeichensatz gelesen, steht etwa „StraÃŸe“ statt „Straße“ in Ihren Daten. Hier zeigt Famtrace solche Texte, ohne dass Sie etwas eingeben müssen. Durchsucht werden dieselben Felder wie bei **Suchen und Ersetzen**.
 
-1. Klicken Sie auf den Reiter **Zeichenfehler**. Die Liste wird geladen.
+1. Wählen Sie **Fehlerhafte Umlaute korrigieren**. Die Liste wird geladen.
 2. Sehen Sie sich die Treffer an. Jeder zeigt den Text vorher und nachher. Entfernen Sie den Haken, wo nichts geändert werden soll.
 3. Klicken Sie auf **… Texte korrigieren**.
 4. Bestätigen Sie mit **Korrigieren**.
@@ -66,7 +76,7 @@ Korrigiert werden nur die fehlerhaften Zeichen. Richtige Umlaute im selben Text 
 
 ## Ereignisarten umstellen
 
-Manche Programme erlauben eigene Namen für Ereignisse, etwa „Erneute Heirat“. Hier machen Sie daraus Standard-Ereignisarten oder Assoziationen, also Verbindungen wie Pate oder Trauzeuge. Die Möglichkeiten sind dieselben wie beim Schritt **Zuordnen** im [Import](/famtrace/handbuch/gedcom/import/).
+Manche Programme erlauben eigene Namen für Ereignisse, etwa „Erneute Heirat“. Unter **Eigene Ereignisse richtig einordnen** machen Sie daraus Standard-Ereignisarten oder Assoziationen, also Verbindungen wie Pate oder Trauzeuge. Die Möglichkeiten sind dieselben wie beim Schritt **Ereignisse zuordnen** im [Import](/famtrace/handbuch/gedcom/import/).
 
 1. Wählen Sie links einen Namen.
 2. Sehen Sie sich die Beispiele an.
@@ -84,17 +94,21 @@ Steht zum Beispiel „Pate“ oder „Trauzeuge“ als eigenes Ereignis bei eine
 3. Die **Rolle** kontrollieren. Vorgeschlagen wird der Name des Ereignisses.
 4. Auf **Unter Prüfungen zuordnen** klicken.
 
-Dabei wird noch nichts umgewandelt. Die Maske [Assoziationen zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen) öffnet sich mit den Einträgen dieses Namens. Dort wird jeder Eintrag der passenden Person oder dem Paar zugeordnet. Bis dahin bleibt er ein Ereignis.
+Mit dem Klick wird noch nichts umgewandelt. Die Maske [Assoziationen zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen) öffnet sich mit den Einträgen dieses Namens. Dort wird jeder Eintrag der passenden Person oder dem Paar zugeordnet. Bis dahin bleibt er ein Ereignis.
+
+Nach der Zuordnung stehen Rolle und Person bei der Assoziation. Der Text des Ereignisses und seine Notiz wandern zusammen in die Notiz der Assoziation. Ordnen Sie niemanden zu, kommen beide in die Notiz der Person.
+
+Ein Ereignis mit weiteren Angaben, etwa einem Medium, einer Ursache oder einem Sperrvermerk, bleibt ein Ereignis, weil eine Assoziation dafür keinen Platz hat. Famtrace nennt die Zahl dieser Ereignisse vorab. Lässt sich kein Ereignis eines Namens umwandeln, fehlt der Knopf **Unter Prüfungen zuordnen**, und der Name wird nicht mehr als Assoziation vorgeschlagen.
 
 ## Ereignisse bearbeiten: viele Ereignisse auf einmal ändern
 
 Hier suchen Sie Ereignisse einer Art nach ihren Angaben und ändern alle Treffer in einem Schritt. Ein Beispiel: Jede Eheschließung vor Juni 1798, bei der die Art fehlt, wird als kirchlich gekennzeichnet.
 
-![Reiter Ereignisse bearbeiten: Eheschließungen vor 1840 ohne Art der Heirat werden auf kirchlich gesetzt](../../../../assets/handbook/ereignisse-bearbeiten.png)
+![Aufgabe Viele Ereignisse auf einmal ändern: Eheschließungen vor 1840 ohne Art der Heirat werden auf kirchlich gesetzt](../../../../assets/handbook/ereignisse-bearbeiten.png)
 
 ### Ereignisse suchen
 
-1. Klicken Sie auf den Reiter **Ereignisse bearbeiten**.
+1. Wählen Sie **Viele Ereignisse auf einmal ändern**.
 2. Wählen Sie die **Ereignisart**, etwa **Eheschließung**.
 3. Stellen Sie unter **Bedingungen** ein, was zutreffen muss. Mit **Bedingung** kommt eine Zeile dazu. Alle Bedingungen müssen zugleich zutreffen.
 
@@ -111,9 +125,9 @@ Das Datum selbst können Sie hier nicht ändern. Ohne Bedingung trifft die Ände
 
 ## Änderungen zurücknehmen
 
-Direkt nach dem Ersetzen, Vereinheitlichen, Korrigieren, Umstellen oder Ändern erscheint **Zurücknehmen**. Später gehen Sie so vor:
+Direkt nach dem Ersetzen, Vereinheitlichen, Korrigieren, Umstellen oder Ändern erscheint unten rechts eine Meldung mit **Rückgängig**. Sie bleibt, bis Sie diese schließen oder die Ansicht wechseln. Später gehen Sie so vor:
 
-1. Klicken Sie oben auf **Frühere Läufe**.
-2. Klicken Sie beim gewünschten Lauf auf **Zurücknehmen** und bestätigen Sie.
+1. Klicken Sie auf **Etwas rückgängig machen**, auf der Startseite oder oben rechts in einer Aufgabe.
+2. Klicken Sie beim gewünschten Lauf auf **Rückgängig** und bestätigen Sie mit **Rückgängig machen**.
 
-Ein Lauf ist eine solche Änderung in einem Schritt. Unter **Frühere Läufe** stehen auch die Zuordnungen, die Sie unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) bei **Weitere Felder** vorgenommen haben. Was Sie seitdem erneut geändert haben, bleibt unangetastet. Famtrace sagt Ihnen, wie viele Werte zurückgesetzt und wie viele übersprungen wurden.
+Ein Lauf ist eine solche Änderung in einem Schritt. Unter **Etwas rückgängig machen** stehen auch die Zuordnungen, die Sie unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) bei **Weitere Felder** vorgenommen haben. Was Sie seitdem erneut geändert haben, bleibt unangetastet. Famtrace sagt Ihnen, wie viele Werte zurückgesetzt und wie viele übersprungen wurden.

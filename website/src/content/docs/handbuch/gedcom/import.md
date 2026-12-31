@@ -28,46 +28,68 @@ Es gibt zwei Wege.
 1. Klicken Sie oben links auf den Projektnamen und dann auf **GEDCOM-Import**.
 2. Klicken Sie auf **GEDCOM-Datei auswählen**.
 
-Der Import führt Sie durch höchstens fünf Schritte: **Datei**, **Prüfen**, **Zuordnen**, **Abgleichen** und **Übernehmen**.
+Der Import führt Sie durch fünf Schritte: **Datei**, **Angaben prüfen**, **Ereignisse zuordnen**, **Personen vergleichen** und **Importieren**. Gibt es in einem Schritt nichts zu klären, geht es dort gleich weiter.
+
+## So sind die Schritte aufgebaut
+
+Jede Seite stellt nur eine Frage. Darunter stehen die Antworten.
+
+- Kennt Famtrace eine wahrscheinliche Antwort, ist sie mit **Vorschlag** gekennzeichnet und schon ausgewählt.
+- Neben **Unsicher?** steht, welche Antwort Sie ohne Risiko wählen können. **Mehr dazu** oder die Taste F1 öffnet die Erklärung zu genau dieser Frage.
+- **Übernehmen und weiter** speichert die Antwort und zeigt die nächste Frage.
+- **Alle Vorschläge übernehmen** beantwortet alle offenen Fragen des Schritts auf einmal. Famtrace fragt vorher nach.
+- Seltener gebrauchte Antworten stehen unter **Weitere Möglichkeiten**.
+- Rechts sehen Sie, was schon erledigt und was noch offen ist. Ein Klick darauf öffnet die Frage wieder.
+
+Bis Sie im letzten Schritt **Jetzt importieren** anklicken, kommen keine Personen und Ereignisse ins Projekt. Mit **Abbrechen** hören Sie jederzeit vorher auf.
 
 ## Schritt 1: Datei
 
-1. Kontrollieren Sie den **Dialekt**. Damit ist gemeint, welches Programm die Datei erzeugt hat, denn viele Programme haben Eigenheiten. Famtrace wählt ihn anhand der Datei vor.
-2. Kontrollieren Sie die Vorschau der Zeilen mit Sonderzeichen.
-3. Klicken Sie auf **Weiter**.
+Famtrace zeigt, was es über die Datei weiß.
+
+1. Prüfen Sie Name und Herkunft der Datei. Ist es die falsche, klicken Sie auf **Andere Datei wählen…**.
+2. Sehen Sie sich die Beispiele unter **Sind Umlaute und Sonderzeichen richtig?** an.
+3. Klicken Sie auf **Weiter: Angaben prüfen**.
+
+Hat Ihr Projekt schon Personen, steht das ebenfalls dort. Famtrace vergleicht sie dann mit der Datei, damit niemand doppelt angelegt wird.
+
+Unter **Weitere Einstellungen** finden Sie das **Herkunftsprogramm** und den **Zeichensatz**. Famtrace erkennt beides selbst. Das Herkunftsprogramm ist wichtig, weil viele Programme ihre Eigenheiten haben. Ändern müssen Sie es nur, wenn Famtrace sich irrt. Auch Dateien aus Heredis erkennt Famtrace.
 
 ### Umlaute werden falsch dargestellt
 
-Sehen Sie in der Vorschau seltsame Zeichen statt ä, ö, ü oder ß, ändern Sie den **Zeichensatz**. Er legt fest, wie die Buchstaben der Datei gelesen werden. Vorgewählt ist **Automatisch**. Probieren Sie andere Einträge aus, bis die Vorschau richtig aussieht.
+Sehen Sie in den Beispielen seltsame Zeichen statt ä, ö, ü oder ß, klicken Sie auf **Sehen falsch aus…** und ändern Sie den **Zeichensatz**. Er legt fest, wie die Buchstaben der Datei gelesen werden. Vorgewählt ist **Automatisch**. Probieren Sie andere Einträge aus, bis die Beispiele richtig aussehen.
 
-## Schritt 2: Prüfen
+## Schritt 2: Angaben prüfen
 
-Famtrace liest die Datei und zeigt Auffälligkeiten einzeln an. Das sind zum Beispiel nicht lesbare Daten, falsch kodierte Zeichen oder Verweise ins Leere.
+Famtrace liest die Datei und fragt nach, wo etwas unklar ist. Das sind zum Beispiel nicht lesbare Daten, falsche Umlaute oder Verweise auf Einträge, die in der Datei fehlen.
 
-![Schritt Prüfen: eine Auffälligkeit der Datei mit den Möglichkeiten, sie zu behandeln](../../../../assets/handbook/import-pruefen.png)
+![Schritt Angaben prüfen: ein nicht lesbares Datum mit dem Vorschlag von Famtrace und den anderen Antworten](../../../../assets/handbook/import-pruefen.png)
 
-1. Lesen Sie den Ausschnitt aus der Datei.
-2. Wählen Sie, was geschehen soll, zum Beispiel **Korrigieren** oder **Als Freitext übernehmen**.
-3. Klicken Sie auf **Übernehmen und weiter**. Mit **Überspringen** gehen Sie zur nächsten offenen Auffälligkeit.
-4. Sind alle entschieden, klicken Sie auf **Weiter**.
+1. Lesen Sie, was in der Datei steht. Mit **Stelle in der Datei ansehen** sehen Sie auch die Zeilen darum herum.
+2. Wählen Sie die passende Antwort.
+3. Klicken Sie auf **Übernehmen und weiter**.
 
-Wollen Sie nicht jede einzeln ansehen, klicken Sie auf **Rest wie vorgeschlagen**. Wo es keinen Vorschlag gibt, bleibt die Angabe unverändert. Findet Famtrace nichts, steht dort „Keine Auffälligkeiten“.
+Kommt derselbe Fehler öfter vor, bietet Famtrace ein Kästchen an, mit dem Ihre Antwort auch für die weiteren Fälle gilt. Findet Famtrace nichts, steht dort **Die Datei ist in Ordnung**.
 
 Hier kann Famtrace auch aus kirchlichen Feiertagen wie `Ostern 1756` ein Datum berechnen. Mehr zu Daten steht unter [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/).
 
+Was die einzelnen Fragen bedeuten, steht unter [Prüfungen und Zuordnungen beim Import](/famtrace/handbuch/gedcom/import-entscheidungen/).
+
 ### Die Datei ist wahrscheinlich unvollständig
 
-Bricht ein Export ab, fehlt der Datei hinten ein Teil. Famtrace erkennt das daran, dass das Dateiende (`0 TRLR`) fehlt, oder daran, dass die Datei auf Familien oder Quellen verweist, aber keine einzige enthält. Dann steht oben im Schritt **Prüfen** der Hinweis **Die Datei ist wahrscheinlich unvollständig** mit den Gründen.
+Bricht ein Export ab, fehlt der Datei hinten ein Teil. Famtrace erkennt das daran, dass das Dateiende (`0 TRLR`) fehlt, oder daran, dass die Datei auf Familien oder Quellen verweist, aber keine einzige enthält. Dann steht oben im Schritt **Angaben prüfen** der Hinweis **Die Datei ist wahrscheinlich unvollständig** mit den Gründen.
 
 Wiederholen Sie in diesem Fall den Export in Ihrem alten Programm und importieren Sie die neue Datei. Gehen Sie trotzdem weiter, fragt Famtrace erst nach. Die Frage nennt, was beim Import fehlen wird. Erst mit **Trotzdem importieren** geht es weiter.
 
 ### Bilder und Dokumente (Medien)
 
-Nennt die Datei Bilder oder Dokumente, gibt es im Schritt **Prüfen** zusätzlich die Kachel **Medien**. Klicken Sie darauf. Sie sehen, welche Dateien gefunden wurden und welche fehlen.
+Fehlen Bilder oder Dokumente, die in der Datei genannt sind, fragt Famtrace nach den Angaben: **Wo liegen diese Bilder heute?** Sie sehen jeden Ordner aus der Datei und wie viele Bilder dort fehlen.
 
-- Mit **Ordner wählen…** zeigen Sie Famtrace, wo die Dateien eines Ordners liegen.
-- Mit **Datei wählen…** ordnen Sie eine einzelne Datei zu.
-- Entfernen Sie den Haken bei Medien, die Sie nicht übernehmen wollen.
+- Mit **Ordner wählen…** zeigen Sie Famtrace, wo die Bilder eines Ordners heute liegen.
+- Unter **Einzelne Dateien ansehen, zuordnen oder weglassen** ordnen Sie mit **Datei wählen…** eine einzelne Datei zu. Entfernen Sie dort den Haken bei Medien, die Sie nicht übernehmen wollen.
+- Mit der Tastatur gehen Sie dort mit den Pfeiltasten durch die Liste, markieren mit der Leertaste und erweitern die Markierung mit Umschalt und Pfeiltaste.
+
+Haben Sie die Bilder gerade nicht zur Hand, gehen Sie einfach weiter. Sie können sie nach dem Import suchen.
 
 Am einfachsten liegen die Medien im selben Ordner wie die `.ged`-Datei oder in Unterordnern davon. Dort sucht Famtrace selbst.
 
@@ -75,43 +97,81 @@ Am einfachsten liegen die Medien im selben Ordner wie die `.ged`-Datei oder in U
 Famtrace verknüpft die Dateien nur. Verschieben oder löschen Sie die Dateien nach dem Import nicht.
 :::
 
-## Schritt 3: Zuordnen
+## Schritt 3: Ereignisse zuordnen
 
-Dieser Schritt erscheint nur, wenn die Datei eigene Ereignisarten enthält. Das sind Ereignisse, die Ihr altes Programm selbst benannt hat.
+Diese Fragen gibt es nur, wenn die Datei Ereignisse enthält, die Ihr altes Programm selbst benannt hat. Famtrace fragt für jede Bezeichnung einmal: **Was ist mit „…“ gemeint?** Ihre Antwort gilt für alle Einträge mit dieser Bezeichnung.
 
-Für jede entscheiden Sie, wie sie übernommen wird, zum Beispiel **Als Standard-Ereignis** oder **Eigene Ereignisart behalten**. Klicken Sie dann auf **Übernehmen und weiter**. Ihre Zuordnungen werden für das Projekt gespeichert und beim nächsten Import vorbelegt.
+Meist passt eine dieser Antworten:
 
-Bei **Als Assoziation (z. B. Pate, Patin, Trauzeuge)** wird im Import noch keine Person zugeordnet. Die Einträge kommen als Ereignisse ins Projekt und stehen danach unter **Prüfungen**, siehe [Assoziationen zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen).
+- **Als eigenes Ereignis behalten**: Die Bezeichnung bleibt, wie sie ist.
+- **Ist dasselbe wie ein Ereignis in Famtrace**: Aus „Wohnung“ wird zum Beispiel **Wohnort**.
+- **Nennt eine andere Person**: Das passt für Paten und Trauzeugen. Im Import wird noch keine Person zugeordnet. Die Einträge kommen als Ereignisse ins Projekt und stehen danach unter **Prüfungen**, siehe [Assoziationen zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen).
 
-## Schritt 4: Abgleichen
+Famtrace merkt sich Ihre Antworten für das Projekt und schlägt sie beim nächsten Import wieder vor. Sie bleiben auch gespeichert, wenn Sie den Import danach abbrechen.
 
-Beim Abgleichen verhindert Famtrace, dass Personen doppelt angelegt werden. In einem neuen, leeren Projekt entfällt der Schritt. Er entfällt auch, wenn es nichts zu entscheiden gibt.
+## Schritt 4: Personen vergleichen
 
-Wählen Sie bei jeder aufgeführten Person oder Quelle den passenden Eintrag aus Ihrem Projekt. Gibt es keinen, wählen Sie **Als neue Person anlegen** oder **Als neue Quelle anlegen**. Klicken Sie am Ende auf **Weiter**.
+Famtrace vergleicht die Datei mit Ihrem Projekt, damit niemand doppelt angelegt wird. In einem neuen, leeren Projekt gibt es hier keine Fragen.
 
-Nach dem Import kann ein **Feldvergleich** folgen. Er zeigt, wo sich Datei und Projekt widersprechen. Sie wählen **Aktuell** (Ihr Wert), **Neu** (Wert aus der Datei) oder, wo angeboten, **Beide**. Dann klicken Sie auf **Abgleich anwenden**. Mit **Später prüfen** verschieben Sie das.
+Ähnelt jemand aus der Datei einer Person in Ihrem Projekt, fragt Famtrace: **Ist das dieselbe Person?** Links steht die Person **In der Datei**, rechts die Person **In Ihrem Projekt**, mit allen Angaben, auch zu Eltern, Heiraten und Kindern, samt Quellen und Fundstelle.
 
-![Schritt Abgleichen: Feldvergleich mit dem aktuellen Wert, dem Wert aus der Datei und der Wahl Aktuell, Neu oder Beide](../../../../assets/handbook/import-abgleich.png)
+- **gleich** heißt, dass beide Seiten zu dieser Angabe dasselbe sagen. **verschieden** heißt, dass sie sich unterscheiden. Steht nur auf einer Seite etwas, erscheint keines von beiden.
+- Verweisen beide auf dieselbe Quelle, aber auf verschiedene Fundstellen, weist ein **Tipp** darauf hin.
+- Eine Quelle aus Ihrem Projekt öffnen Sie mit einem Klick. Die Quellen der Datei lassen sich erst nach dem Import öffnen.
+
+Die Antworten stehen darunter:
+
+- **Ja, dieselbe Person**: Neue Angaben aus der Datei kommen zur vorhandenen Person dazu.
+- **Nein, als neue Person anlegen**: Die Person wird zusätzlich angelegt.
+
+Unter **Weitere Möglichkeiten** sehen Sie andere ähnliche Personen aus Ihrem Projekt, falls es welche gibt. Für Quellen stellt Famtrace dieselbe Frage. Personen, die genau übereinstimmen, ordnet Famtrace selbst zu. Rechts unten zeigt **Ansehen**, welche das sind.
+
+## Schritt 5: Importieren
+
+Famtrace fasst zusammen, was in das Projekt kommt, und fragt: **Alles geklärt. Jetzt importieren?** Mit **Zurück** können Sie Ihre Antworten noch ändern. Erst ein Klick auf **Jetzt importieren** startet den Import.
+
+Sie sehen den Fortschritt. Mit **Abbrechen** können Sie den Import stoppen, dann kommen keine Daten ins Projekt. Ganz am Ende, beim Speichern und Aufräumen, ist das nicht mehr möglich.
+
+### Datei und Projekt widersprechen sich
+
+Haben Sie in Schritt 4 Personen zugeordnet, können sich einzelne Angaben unterscheiden. Dann fragt Famtrace direkt nach dem Import: **Welche Angabe soll gelten?**
+
+![Schritt Importieren: Bei einer Geburt stehen die Angabe aus dem Projekt, die Angabe aus der Datei und die Antwort Beide behalten zur Wahl](../../../../assets/handbook/import-abgleich.png)
+
+Wählen Sie die Angabe aus Ihrem Projekt, die Angabe aus der Datei oder, wo angeboten, **Beide behalten**. Bei Ereignissen stehen die Quellen mit Fundstelle unter jeder Antwort. Ein Klick auf eine Quelle aus Ihrem Projekt öffnet sie, ohne die Antwort auszuwählen.
+
+Mit **Überall mein Projekt behalten** beantworten Sie alle offenen Fragen auf einmal. Mit **Später entscheiden** verschieben Sie das. Bis dahin bleiben Ihre bisherigen Angaben stehen.
+
+Unter den Fragen klappen Sie auf, was Sie nicht entscheiden müssen:
+
+- **Wird automatisch übernommen** zeigt, was Famtrace ohne Frage aus der Datei übernimmt: neue und geänderte Angaben, neue Quellen und was entfernt wird.
+- **Übereinstimmende Angaben ansehen** zeigt, was in Datei und Projekt gleich ist, mit Wert und Quellen.
+
+### Neue Fassung eines früheren Imports
 
 Erkennt Famtrace die Datei als neuere Fassung eines früheren Imports, steht das schon im Schritt **Datei**. Dann übernimmt Famtrace Änderungen aus der Datei selbst, wenn Sie die Angabe seit dem letzten Import nicht bearbeitet haben. Gibt es nichts zu entscheiden, geschieht das sofort. Sonst zeigt der Vergleich die Fälle, die Sie klären müssen. Mehr dazu unter [Datei erneut importieren](/famtrace/handbuch/gedcom/erneut-importieren/).
 
-## Schritt 5: Übernehmen
-
-Jetzt werden die Daten in das Projekt geschrieben. Sie sehen den Fortschritt. Mit **Abbrechen** können Sie den Import stoppen, dann wird nichts übernommen. Während **Finalisieren** und **Aufräumen** ist das nicht mehr möglich. Am Ende steht **Import abgeschlossen**.
-
 ## Nach dem Import
 
-- Die Ergebnisseite zählt, was übernommen wurde.
-- Warten Ereignisse auf ihre Person, nennt die Ergebnisseite die Anzahl. **Assoziationen zuordnen** öffnet die Maske dafür.
-- Mit **Protokoll anzeigen** lesen Sie Einzelheiten nach. Warnungen stehen dort unter **Warnungen**, nach Art gruppiert und mit einem Hinweis, was Sie tun können. Bei fehlenden Mediendateien führt Sie **Unter „Prüfungen“ ansehen** zur Liste der betroffenen Medien.
-- Später öffnen Sie das Protokoll auf der Seite **GEDCOM-Import** unter **Frühere Importe** mit **Protokoll anzeigen**. Importe aus Versionen bis 0.12.0 haben dort kein Protokoll. Die Protokolle liegen auf diesem Rechner, nicht im Projekt.
-- Famtrace prüft die Daten automatisch. Die Hinweise finden Sie in der Seitenleiste unter **Prüfungen**.
-- Mit **Zu den Personen** sehen Sie Ihre Daten an.
+Am Ende steht **Fertig. Ihre Daten sind im Projekt.** Darunter sehen Sie, wie viele Personen und Familien dazugekommen sind, und was Sie jetzt noch tun können:
 
-War der Import ein Fehler, öffnen Sie über den Projektnamen wieder **GEDCOM-Import**. Unter **Letzter Import** können Sie ihn mit **Zurücknehmen** rückgängig machen. In einem schreibgeschützten Projekt fehlt dieser Knopf.
+- **Paten und Zeugen zuordnen**, wenn Ereignisse auf ihre Person warten. **Assoziationen zuordnen** öffnet die Maske dafür.
+- Fehlende Bilder mit **Bilder suchen** nachholen.
+- **Abweichende Angaben prüfen**, wenn Sie den Vergleich verschoben haben.
+- **Import rückgängig machen…**, wenn der Import falsch war.
+
+**Zu den Personen** zeigt Ihre Daten. **Weitere Datei importieren** beginnt von vorn.
+
+Unter **Einzelheiten und Protokoll** stehen alle Zahlen und mit **Protokoll anzeigen** die Einzelheiten. Warnungen stehen dort unter **Warnungen**, nach Art gruppiert und mit einem Hinweis, was Sie tun können. Hat ein Ort schon eine andere Notiz oder GOV-Kennung als die Datei, bleibt Ihre Angabe erhalten, und das Protokoll nennt den Ort und den Wert der Datei. Beim [erneuten Import](/famtrace/handbuch/gedcom/erneut-importieren/) nennt es nur den Ort. Bei fehlenden Mediendateien führt Sie **Unter „Prüfungen“ ansehen** zur Liste der betroffenen Medien.
+
+Später öffnen Sie das Protokoll auf der Seite **GEDCOM-Import** unter **Frühere Importe** mit **Protokoll anzeigen**. Importe aus Versionen bis 0.12.0 haben dort kein Protokoll. Die Protokolle liegen auf diesem Rechner, nicht im Projekt.
+
+Famtrace prüft die Daten nach dem Import automatisch. Die Hinweise finden Sie in der Seitenleiste unter **Prüfungen**.
+
+Haben Sie die Seite schon verlassen, öffnen Sie über den Projektnamen wieder **GEDCOM-Import**. Unter **Letzter Import** können Sie den Import mit **Rückgängig** zurücknehmen. In einem schreibgeschützten Projekt fehlt dieser Knopf.
 
 :::caution[Zurücknehmen]
-Dabei gehen auch alle Änderungen verloren, die Sie seit dem Import gemacht haben.
+Dabei verschwinden auch alle Änderungen aus dem Projekt, die Sie seit dem Import gemacht haben. Famtrace [sichert den Stand vorher](/famtrace/handbuch/gedcom/erneut-importieren/#import-zurücknehmen).
 :::
 
 ## Import und freie Version

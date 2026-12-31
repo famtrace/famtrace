@@ -18,6 +18,8 @@ sidebar:
 - **Sanduhr**: Vorfahren und Nachkommen zusammen.
 - **Fächer**: die Vorfahren als Halbrund, die gewählte Person in der Mitte.
 
+Hat jemand mehrere Ehen, stehen alle Partner in der Reihenfolge der Ehen neben der Person, mit Zeichen und Nummer der Ehe. Die Kinder hängen an der jeweiligen Ehe.
+
 Bei den ersten drei Ansichten wählen Sie zwischen **Hochformat** und **Querformat**. Famtrace merkt sich Ihre Wahl.
 
 ![Stammbaum einer Person mit Vorfahren und Nachkommen](../../../../assets/handbook/stammbaum.png)
@@ -27,7 +29,7 @@ Bei den ersten drei Ansichten wählen Sie zwischen **Hochformat** und **Querform
 - **Fest**: Jeder Vorfahre hat seinen festen Platz, auch wenn daneben jemand unbekannt ist. Diese Form zeigt bis zu 11 Generationen.
 - **Kompakt**: Der Platz richtet sich nach den bekannten Vorfahren. Diese Form zeigt bis zu 20 Generationen.
 
-Mit **Partner & Kinder** blenden Sie Partner und Kinder der Person in der Mitte ein oder aus.
+Mit **Partner & Kinder** blenden Sie Partner und Kinder der Person in der Mitte ein oder aus. Gezeigt werden alle Partner dieser Person, jeder mit den gemeinsamen Kindern.
 
 ![Fächer mit den Vorfahren einer Person als Halbrund](../../../../assets/handbook/faecher.png)
 

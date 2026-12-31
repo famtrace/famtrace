@@ -7,15 +7,16 @@ sidebar:
 
 ## Welche Namensfelder gibt es?
 
-Öffnen Sie eine Person, stehen die Namensfelder oben in der **ÜBERSICHT**. **Vorname(n)** und **Nachname** sehen Sie immer. Die übrigen Felder sind anfangs ausgeblendet. Ein kleines „i“ neben jedem Feld erklärt, was hineingehört.
+Öffnen Sie eine Person, stehen die Namensfelder oben in der **ÜBERSICHT**. **Vorname(n)** und **Nachname** sehen Sie immer. Die übrigen Felder sind anfangs ausgeblendet. Ein ausgefülltes **Titelsuffix** ist aber immer sichtbar und steht in der App überall beim Namen, mit dem Nachnamen voran als „Schmitt, Friedrich II.“. Ein kleines „i“ neben jedem Feld erklärt, was hineingehört.
 
 | Feld | Was gehört hinein? | Beispiel |
 | --- | --- | --- |
 | **Vorname(n)** | alle Vornamen zusammen | `Johann Friedrich` |
 | **Nachname** | der Familienname ohne Namenspräfix | `Müller` |
 | **Namenspräfix** | Wörter, die zum Nachnamen gehören | `von`, `van der`, `de` |
-| **Titelpräfix** | Titel vor dem ganzen Namen | `Dr.`, `Pfarrer` |
+| **Titelpräfix** | Titel vor dem ganzen Namen | `Dr.`, `Professor`, `Baron`, `Graf` |
 | **Titelsuffix** | Zusatz hinter dem Namen | `sen.`, `jun.`, `III.` |
+| **Rufname** | der im Alltag benutzte Vorname | `Friedrich` |
 | **Spitzname** | wie jemand genannt wurde | `Hans` |
 
 Famtrace speichert Ihre Eingabe, sobald Sie das Feld verlassen.
@@ -43,17 +44,15 @@ Schreiben Sie einen Geburtsnamen nicht als „geb. …“ in das Feld **Nachname
 
 Zur Wahl stehen **unbekannt**, **Geburtsname**, **Mädchenname**, **Ehename**, **auch bekannt als**, **Einwanderungsname**, **Berufsname** und **Sonstige**.
 
+Soll ein weiterer Name der Hauptname werden, können Sie beide [mit einem Klick tauschen](/famtrace/handbuch/personen/person-bearbeiten/#weitere-namen-geburtsname-ehename-andere-schreibweise).
+
 Zu jedem weiteren Namen können Sie eine Quelle angeben. Mehr dazu steht unter [Quellen und Zitate](/famtrace/handbuch/quellen/quellen-und-zitate/).
 
 ## Rufname und Spitzname
 
-Famtrace hat kein eigenes Feld für den Rufnamen. Das ist der Vorname, mit dem jemand angesprochen wurde. Tragen Sie alle Vornamen bei **Vorname(n)** ein. Welcher davon der Rufname war, können Sie in den Notizen festhalten.
+Der Rufname ist der Vorname, mit dem jemand im Alltag angesprochen wurde. Tragen Sie alle Vornamen bei **Vorname(n)** ein und den Rufnamen zusätzlich bei **Rufname**. Steht er so bei den Vornamen, ist er in der Überschrift der Personenseite unterstrichen. Das gilt für ganze Wörter und Bindestrichnamen: „Karl“ wird in „Karl-Heinz“ nicht unterstrichen.
 
-Ein Spitzname steht im ganzen Namen in Anführungszeichen. Der ganze Name setzt sich in dieser Reihenfolge zusammen: Titelpräfix, Vornamen, Spitzname, Namenspräfix, Nachname, Titelsuffix.
-
-:::note[Seite Bereinigen]
-Auf der Seite [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/) heißt das Feld Spitzname **Personen · Rufname**.
-:::
+Ein Spitzname ist dagegen eine andere Form wie `Hans` für Johannes. Er steht im ganzen Namen in Anführungszeichen. Der ganze Name setzt sich in dieser Reihenfolge zusammen: Titelpräfix, Vornamen, Spitzname, Namenspräfix, Nachname, Titelsuffix.
 
 ## Unbekannte Namensteile
 

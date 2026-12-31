@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-Famtrace schreibt Wörter aus, wo Platz ist. Wo eine Abkürzung steht, sehen Sie an der Überschrift oder Beschriftung ein kleines „i“. Ein Klick darauf zeigt die Bedeutung. In gedruckten Dokumenten gibt es kein „i“. Familienbuch, Melderegister sowie Vorfahren- und Nachfahrenbuch haben dafür die Seite **Zeichen und Abkürzungen** nach der Titelseite, das Familiengruppenblatt einen Abschnitt am Fuß.
+Famtrace schreibt Wörter aus, wo Platz ist. Wo eine Abkürzung steht, sehen Sie an der Überschrift oder Beschriftung ein kleines „i“. Ein Klick darauf zeigt die Bedeutung. In gedruckten Dokumenten gibt es kein „i“. Familienbuch, Melderegister sowie Vorfahren- und Nachfahrenbuch haben dafür die Seite **Zeichen und Abkürzungen** nach der Titelseite, Personenbericht und Familiengruppenblatt einen Abschnitt am Fuß.
 
 ## Was bedeuten S.v., T.v., J. und die anderen Abkürzungen?
 
@@ -19,6 +19,7 @@ Famtrace schreibt Wörter aus, wo Platz ist. Wo eine Abkürzung steht, sehen Sie
 | J., M., W., T. | Jahre, Monate, Wochen, Tage | Angaben zum Alter |
 | y, m, w, d | Jahre, Monate, Wochen, Tage | Alter in der Schreibweise GEDCOM |
 | greg., jul., hebr., frz. Rev. | gregorianisch, julianisch, hebräisch, französischer Revolutionskalender | Datumsfelder, Lebenslauf, Dokumente |
+| (…) | Datumsangabe im Wortlaut übernommen | gedruckte Dokumente |
 | ABT, CAL, EST | etwa, berechnet, geschätzt | Daten, wenn die GEDCOM-Kurzformen eingeschaltet sind |
 | BEF, AFT | vor, nach | ebenso |
 | FROM … TO, BET … AND | von … bis, zwischen … und | ebenso |
@@ -28,7 +29,7 @@ Famtrace schreibt Wörter aus, wo Platz ist. Wo eine Abkürzung steht, sehen Sie
 | Nr. | Nummer | Melderegister, Vorfahren- und Nachfahrenbuch |
 | N. N. | unbekannter Name (lateinisch nomen nominandum) | Melderegister, Vorfahren- und Nachfahrenbuch |
 | Q | Quelle mit ihrer Nummer im Quellenverzeichnis | Familienbuch |
-| PStG | Personenstandsgesetz | Voreinstellung zum Datenschutz bei Büchern |
+| PStG | Personenstandsgesetz | Erklärung zu **Welche Regeln gelten?** beim Familienbuch und beim Melderegister |
 | GEDCOM | Genealogical Data Communication, das Austauschformat für Stammbaumdaten (.ged) | Import und Export |
 | UTF-8, UTF-16 | Unicode Transformation Format | Zeichensatz beim Import |
 | ANSEL | American National Standard for Extended Latin | Zeichensatz beim Import |

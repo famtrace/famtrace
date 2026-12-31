@@ -34,10 +34,22 @@ Wählen Sie bei **Geburt** wieder **Lebend geboren** und speichern Sie. Famtrace
 
 ## Zwillinge und Drillinge erfassen
 
-Die Geschwister müssen Kinder derselben Familie sein.
+Die Geschwister müssen Kinder derselben Familie sein. Verknüpfen Sie deshalb zuerst alle Kinder mit der Familie. Danach haben Sie zwei Wege.
 
-1. Verknüpfen Sie zuerst alle Kinder mit der Familie.
-2. Zeigen Sie auf eines der Kinder und klicken Sie auf **Geburt bearbeiten**.
+Zur Auswahl stehen nur Geschwister, deren Geburtsdatum gleich ist, sich mit dem des Kindes überschneidet oder unbekannt ist. Bis zu zwei Tage Abstand sind möglich, etwa bei Geburten um Mitternacht. Ungefähre, geschätzte und berechnete Daten dürfen um etwa ein Jahr abweichen. Bereits verbundene Geschwister erscheinen immer. Fehlt jemand, prüfen Sie die Geburtsdaten beider Kinder.
+
+Auf der Seite der Person:
+
+1. Öffnen Sie das Geburtsereignis eines der Kinder mit dem Stift. Gibt es noch keines, legen Sie ein Ereignis **Geburt** an.
+2. Haken Sie unter **Mehrlingsgeburt mit** alle Geschwister derselben Geburt an. Der Zusatz **gleiches Geburtsdatum** hilft beim Finden.
+3. Klicken Sie auf **Speichern**.
+
+Hat eine Person mehrere Geburtsereignisse, erscheint die Auswahl nur beim bevorzugten.
+
+Über die Kinderzeile:
+
+1. Zeigen Sie auf der Familienseite oder in der Familie eines Elternteils auf eines der Kinder.
+2. Klicken Sie auf den Stift **Geburt bearbeiten**.
 3. Haken Sie unter **Mehrlingsgeburt mit** alle Geschwister derselben Geburt an. Der Zusatz **gleiches Geburtsdatum** hilft beim Finden.
 4. Klicken Sie auf **Speichern**.
 
@@ -45,8 +57,8 @@ Sie müssen das nur bei einem der Kinder tun. Famtrace verbindet alle untereinan
 
 Ein gleiches Geburtsdatum allein macht noch keine Mehrlinge. Sie müssen die Verbindung selbst setzen.
 
-War eines der Kinder eine Totgeburt, wählen Sie das bei diesem Kind im selben Fenster.
+War eines der Kinder eine Totgeburt, wählen Sie das bei diesem Kind im selben Fenster oder im Geburtsereignis.
 
 ## Mehrlingsverbindung ändern
 
-Öffnen Sie **Geburt bearbeiten**, entfernen Sie die falschen Haken und speichern Sie. Famtrace fragt vorher nach. Die Kinder selbst bleiben in der Familie.
+Öffnen Sie auf der Seite der Person das Geburtsereignis mit dem Stift oder öffnen Sie in der Kinderzeile **Geburt bearbeiten**. Entfernen Sie unter **Mehrlingsgeburt mit** die falschen Haken und klicken Sie auf **Speichern**. Famtrace fragt vorher nach. Die Kinder selbst bleiben in der Familie.

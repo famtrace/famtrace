@@ -25,7 +25,7 @@ Ihre Bilder und Dokumente stecken nicht in der Projektdatei. Automatische Sicher
 
 Ist die Datei schon in Ihrem Projekt, tippen Sie den Anfang ihres Namens ein und wählen Sie die Datei aus. So verknüpfen Sie dasselbe Foto mit mehreren Einträgen, etwa ein Hochzeitsbild.
 
-Ein Klick auf ein Bild oder PDF öffnet die Vorschau.
+Ein Klick auf ein Bild oder PDF öffnet die Vorschau. Mit der Tastatur wählen Sie das Bild an und drücken die Eingabetaste.
 
 ## Einen Weblink speichern
 
@@ -58,7 +58,7 @@ Das Medium steht danach beim Ereignis. Das Porträt lässt sich nicht zuordnen.
 
 **Verknüpfung aufheben** löst das Medium nur von diesem Eintrag. Es bleibt in der Medienliste.
 
-Alle Medien finden Sie in der Seitenleiste unter **Medien**. Dort können Sie suchen, bearbeiten und löschen. Neue Medien fügen Sie nicht dort hinzu, sondern beim jeweiligen Eintrag. Löschen Sie ein Medium dort, entfernt Famtrace den Eintrag und alle seine Verknüpfungen. Die Datei auf Ihrer Festplatte bleibt erhalten.
+Alle Medien finden Sie in der Seitenleiste unter **Medien**. Dort können Sie suchen, bearbeiten und löschen. Neue Medien fügen Sie nicht dort hinzu, sondern beim jeweiligen Eintrag. Löschen Sie ein Medium dort, entfernt Famtrace den Eintrag und alle seine Verknüpfungen. Die Datei auf Ihrer Festplatte bleibt erhalten. Der Eintrag kommt in den [Papierkorb](/famtrace/handbuch/datenqualitaet/papierkorb/).
 
 Medien, die mit keinem Eintrag verknüpft sind, finden Sie auch unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) als **Medium ohne Verknüpfung**.
 

@@ -55,7 +55,7 @@ Manchmal stehen mehrere Werte mit Kommas in einem Eintrag, etwa „Ackerer, Adju
 3. Setzen oder entfernen Sie die Haken. Unter **Bitte prüfen** gehört das Komma vielleicht zum Wert, etwa bei einer Bemerkung oder einem Ortsnamen. Diese Einträge sind nicht angehakt.
 4. Klicken Sie auf **… Einträge aufteilen**.
 
-Kommas in Klammern oder Anführungszeichen trennen nicht. Der alte Eintrag wird entfernt, außer er hat Notizen. Direkt danach erscheint **Zurücknehmen**. Später geht das unter [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/) bei **Frühere Läufe**. In einem schreibgeschützten Projekt fehlt der Knopf.
+Kommas in Klammern oder Anführungszeichen trennen nicht. Der alte Eintrag wird entfernt, außer er hat Notizen. Direkt danach erscheint unten rechts eine Meldung mit **Rückgängig**. Später geht das unter [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/) unter **Etwas rückgängig machen**. In einem schreibgeschützten Projekt fehlt der Knopf.
 
 ## Doppelte Einträge zusammenführen
 
@@ -77,6 +77,6 @@ Löschen können Sie nur Einträge ohne Verknüpfung. Nur bei ihnen erscheint da
 
 ## Einen Eintrag wiederherstellen
 
-Fehlt ein Eintrag, legen Sie ihn mit derselben Bezeichnung neu an. Gibt es bei Ihren Daten noch Text mit diesem Wortlaut ohne Verknüpfung, verknüpft Famtrace ihn wieder mit dem Eintrag. Groß- und Kleinschreibung spielt dabei keine Rolle. Notizen eines gelöschten Eintrags kommen so nicht zurück.
+Einen gelöschten Eintrag holen Sie aus dem [Papierkorb](/famtrace/handbuch/datenqualitaet/papierkorb/) zurück. Fehlt er auch dort, legen Sie ihn mit derselben Bezeichnung neu an. Gibt es bei Ihren Daten noch Text mit diesem Wortlaut ohne Verknüpfung, verknüpft Famtrace ihn wieder mit dem Eintrag. Groß- und Kleinschreibung spielt dabei keine Rolle. Notizen eines gelöschten Eintrags kommen so nicht zurück.
 
 Ein versehentliches Zusammenführen nehmen Sie direkt danach mit **Rückgängig** zurück.

@@ -10,13 +10,24 @@ sidebar:
 - Ein **Ereignis** ist etwas, das geschehen ist. Es hat meist Datum und Ort, zum Beispiel Taufe oder Auswanderung.
 - Ein **Merkmal**, auch Attribut genannt, beschreibt die Person, zum Beispiel **Beruf** oder **Konfession**. Sein wichtigster Inhalt ist ein Wert wie „Schmied“.
 
-Beides steht auf der Personenseite unter **LEBENSLAUF**. Merkmale ohne Datum stehen oben, bei Bedarf unter der Überschrift **Merkmale**. Darunter folgen die Ereignisse nach der Zeit.
+Beides steht auf der Personenseite unter **LEBENSLAUF**. Merkmale ohne Datum stehen oben, bei Bedarf unter der Überschrift **Merkmale**. Darunter folgen die Ereignisse nach der Zeit. Ereignisse ohne Datum stehen an ihrer üblichen Stelle, zum Beispiel die Taufe nach der Geburt und die Bestattung nach dem Tod.
 
-Eine Familie ohne eingetragene Heirat steht dort als **Partnerschaft** unter den Angaben ohne Datum. Das gilt, solange **Familienereignisse im Lebenslauf** in den Einstellungen eingeschaltet ist.
+Eine Familie ohne eingetragene Heirat steht dort als **Partnerschaft**, und zwar dort, wo sonst die Heirat stünde. Das gilt, solange **Familienereignisse im Lebenslauf** in den Einstellungen eingeschaltet ist.
 
 Was schon als Zeile in der **ÜBERSICHT** steht, wiederholt Famtrace im Lebenslauf nicht. Das sind normalerweise **Geburt** und **Tod**.
 
+Möchten Sie diese Ereignisse auch im Lebenslauf sehen, öffnen Sie **Einstellungen**, dann **Personendetails**. Unter **Ereigniszeilen auch im Lebenslauf** wählen Sie **Nur mit Datum** oder **Alle**.
+
 ![Personenseite mit dem Lebenslauf: Taufe mit Paten und Quelle, Konfirmation, Berufe und Eheschließung nach Jahrzehnten](../../../../assets/handbook/lebenslauf.png)
+
+## Ereignisse ohne Datum verschieben
+
+Passt die übliche Stelle nicht, verschieben Sie ein Ereignis ohne Datum von Hand.
+
+1. Zeigen Sie mit der Maus auf den Eintrag.
+2. Klicken Sie auf den Pfeil **Ereignis nach oben** oder **Ereignis nach unten**. Ein Rechtsklick mit **Nach oben** oder **Nach unten** geht auch.
+
+Ereignisse mit Datum bleiben nach Datum sortiert. Mit einem Rechtsklick auf ein Ereignis ohne Datum und **Typische Reihenfolge wiederherstellen** nehmen Sie Ihre Verschiebungen zurück.
 
 ## Ereignis hinzufügen
 
@@ -70,7 +81,9 @@ Fehlt eine passende Art, legen Sie diese selbst an.
 3. Geben Sie bei **Tag** ein Kürzel ein, das mit `_` beginnt. Es lässt sich später nicht ändern.
 4. Geben Sie den **Name** ein, wie er angezeigt werden soll.
 5. Wählen Sie **Gilt für** und **Art**: Ereignis oder Attribut.
-6. Wählen Sie den **Zeitpunkt zum Tod** und speichern Sie.
+6. Wählen Sie den **Zeitpunkt zum Tod**.
+7. Kommt die Art bei einer Person nur einmal vor, entfernen Sie den Haken bei **Kann bei einer Person mehrfach vorkommen**. Dann bietet die Zeile in der Übersicht kein **+** an. Bei **Gilt für** „Familien“ gibt es diese Auswahl nicht.
+8. Speichern Sie.
 
 Eine eigene Art können Sie erst löschen, wenn kein Eintrag sie mehr verwendet.
 
@@ -92,5 +105,5 @@ Unter **Einstellungen**, **Tastenkürzel** können Sie häufigen Ereignisarten e
 2. Bestätigen Sie die Rückfrage.
 
 :::caution[Quellenangaben gehen mit]
-Die Quellenzitate und Medienverknüpfungen des Ereignisses werden mitgelöscht. Die Medien selbst bleiben erhalten.
+Die Quellenzitate und Medienverknüpfungen des Ereignisses werden mitgelöscht. Die Medien selbst bleiben erhalten. Das Ereignis kommt in den [Papierkorb](/famtrace/handbuch/datenqualitaet/papierkorb/).
 :::

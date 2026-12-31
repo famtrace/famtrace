@@ -62,6 +62,8 @@ Das GOV (Geschichtliches Orts-Verzeichnis) ist eine Ortsdatenbank des Vereins f�
 
 Famtrace übernimmt die Koordinaten, sofern das GOV welche kennt, und setzt den Namen mit den übergeordneten Ebenen zusammen. Das GOV führt oft mehrere Zugehörigkeiten aus verschiedenen Zeiten. Prüfen Sie den Namen deshalb und ändern Sie ihn bei Bedarf.
 
+Ersetzt ein Treffer einen Namen, steht der bisherige Name unter dem Namensfeld. Mit **Bisherigen Namen behalten** holen Sie ihn zurück, Koordinaten und GOV-Verknüpfung bleiben erhalten. Passt der gespeicherte Ort nicht mehr zu Ihrer Suche in der Liste **Orte**, weist die Liste darauf hin, und **Ort anzeigen** zeigt ihn.
+
 Ändern Sie danach die Koordinaten von Hand oder auf der Karte, ist der Ort nicht mehr mit dem GOV-Eintrag verknüpft.
 
 ## Koordinaten und Karte
@@ -79,7 +81,7 @@ Für die GOV-Suche und für die Karten brauchen Sie eine Internetverbindung. Nam
 
 ## Alle Ereignisse an einem Ort anzeigen
 
-Klicken Sie in der Liste **Orte** in der Spalte **Verknüpfungen** auf die Zahl. Oder doppelklicken Sie auf den Ort. Ein einfacher Klick auf die Zeile öffnet ihn zum Bearbeiten. Mit **Orte durchsuchen…** finden Sie Orte über den Anfang ihres Namens.
+Klicken Sie in der Liste **Orte** in der Spalte **Verknüpfungen** auf die Zahl. Oder doppelklicken Sie auf den Ort. Ein einfacher Klick auf die Zeile öffnet ihn zum Bearbeiten. Mit **Orte durchsuchen…** finden Sie Orte über den Anfang ihres Namens. Geben Sie mehrere Wortanfänge ein, dürfen sie in beliebiger Reihenfolge im Namen vorkommen: „berlin-we“ findet auch „Weißensee, Pankow, Berlin“. Ein einzelnes Wort wird auch innerhalb des Ortsnamens vor dem ersten Komma gefunden: „Weißensee“ findet auch „Berlin-Weißensee“.
 
 ## Doppelte Orte zusammenführen
 
@@ -92,6 +94,6 @@ Direkt danach bietet die Liste **Rückgängig** an. Verlassen Sie die Liste, ist
 
 ## Unbenutzte Orte entfernen und Orte löschen
 
-Mit **Einträge aktualisieren** zeigt Famtrace Orte, die nirgends mehr verwendet werden. Orte mit dem Hinweis **hat eigene Angaben**, etwa Koordinaten oder Notizen, sind nicht angehakt. Prüfen Sie die Haken und bestätigen Sie. Das Fenster hat keinen Rückgängig-Knopf.
+Mit **Unbenutzte Orte entfernen** zeigt Famtrace Orte, die nirgends mehr verwendet werden. Orte mit dem Hinweis **hat eigene Angaben**, etwa Koordinaten oder Notizen, sind nicht angehakt. Prüfen Sie die Haken und bestätigen Sie. Das Fenster hat keinen Rückgängig-Knopf.
 
-Einen einzelnen Ort löschen Sie in der Tabelle mit dem Papierkorb-Symbol. Bei verknüpften Ereignissen bleibt der Ortstext stehen. Quellenzitate des Ortes werden mitgelöscht.
+Einen einzelnen Ort löschen Sie in der Tabelle mit dem Papierkorb-Symbol. Bei verknüpften Ereignissen bleibt der Ortstext stehen. Quellenzitate des Ortes werden mitgelöscht. Der Ort kommt in den [Papierkorb](/famtrace/handbuch/datenqualitaet/papierkorb/), die mit **Unbenutzte Orte entfernen** weggeräumten Orte nicht.

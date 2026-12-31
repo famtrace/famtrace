@@ -68,7 +68,7 @@ Steht eine Person doppelt in der Liste, führen Sie die beiden Einträge direkt 
 2. Klicken Sie oben auf **Zusammenführen**.
 3. Vergleichen Sie die beiden und wählen Sie, was übernommen wird.
 
-Mit **Später prüfen** kehren Sie ohne Änderung zur Personenliste zurück. Wie die Vergleichsseite funktioniert, steht unter [Dubletten zusammenführen](/famtrace/handbuch/datenqualitaet/dubletten/).
+Mit **Später entscheiden** kehren Sie ohne Änderung zur Personenliste zurück. Wie die Vergleichsseite funktioniert, steht unter [Dubletten zusammenführen](/famtrace/handbuch/datenqualitaet/dubletten/).
 
 ## Spalten der Tabelle auswählen
 

@@ -100,6 +100,10 @@ Famtrace versteht auch Englisch, Französisch, Spanisch, Italienisch und Portugi
 
 GEDCOM ist das übliche Austauschformat für Stammbaumdaten. Seine englischen Kürzel wie `ABT` (ungefähr), `BEF` (vor) und `AFT` (nach) können Sie ebenfalls eingeben.
 
+## Datum in Klammern
+
+Steht ein lesbares Datum als Ganzes in Klammern, etwa `(28.05.1885)` oder `(um 1850)`, gilt es als Datum.
+
 ## Was passiert mit Text, der kein Datum ist?
 
 Sie können auch Text wie `kurz nach dem Krieg` eintragen. Er geht nicht verloren. Famtrace bewahrt ihn als Freitext-Datum auf und markiert ihn mit einem Warndreieck.
@@ -109,9 +113,11 @@ Ein Freitext-Datum wird aber nicht als Datum ausgewertet:
 - Famtrace kann nicht danach sortieren.
 - Die Prüfungen auf widersprüchliche Angaben berücksichtigen es nicht.
 
+In Berichten steht der Text unverändert. Aus GEDCOM übernommene Texte stehen dort in Klammern, zum Beispiel „(kurz nach dem Krieg)“.
+
 Sehen Sie ein Warndreieck, obwohl Sie ein Datum gemeint haben, prüfen Sie die Schreibweise. `1850?` oder `Anfang 1850` sind zum Beispiel Freitext. Schreiben Sie stattdessen `um 1850`.
 
-Kirchliche Feiertage wie `Ostern 1756` sind im Datumsfeld ebenfalls Freitext. Nur beim [GEDCOM-Import](/famtrace/handbuch/gedcom/import/) kann Famtrace im Schritt **Prüfen** daraus ein Datum berechnen.
+Kirchliche Feiertage wie `Ostern 1756` sind im Datumsfeld ebenfalls Freitext. Nur beim [GEDCOM-Import](/famtrace/handbuch/gedcom/import/) kann Famtrace im Schritt **Angaben prüfen** daraus ein Datum berechnen.
 
 ## Datumsformat in den Einstellungen ändern
 

@@ -1,10 +1,10 @@
 {
-  "version": "0.15.1",
+  "version": "0.16.0",
   "downloads": {
     "windows": {
-      "version": "0.15.1",
-      "file": "Famtrace_0.15.1_x64-setup.exe",
-      "size": 29098950
+      "version": "0.16.0",
+      "file": "Famtrace_0.16.0_x64-setup.exe",
+      "size": 30138809
     },
     "mac": {
       "version": "0.15.1",

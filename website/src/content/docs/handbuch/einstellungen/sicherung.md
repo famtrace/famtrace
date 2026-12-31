@@ -7,7 +7,7 @@ sidebar:
 
 Eine Sicherung ist eine Kopie Ihres Projekts in einer einzigen Datei mit der Endung `.famtrace-backup`. Sie finden alles dazu auf der Seite **Sicherung**. Um sie zu öffnen, klicken Sie oben links auf den Projektnamen und dann auf **Sicherung**. Sichern und Wiederherstellen geht auch in einem [schreibgeschützten Projekt](/famtrace/handbuch/einstellungen/lizenz/).
 
-![Seite Sicherung mit den Bereichen Neue Sicherung, Automatik und Ordner und Vorhandene Sicherungen](../../../../assets/handbook/sicherung.png)
+![Seite Sicherung mit dem Bereich für eine neue Sicherung und den vorhandenen Sicherungen](../../../../assets/handbook/sicherung.png)
 
 ## Was steckt in einer Sicherung?
 
@@ -23,28 +23,46 @@ Programmeinstellungen und Lizenz gehören nicht dazu.
 2. Schalten Sie bei Bedarf **Verknüpfte Mediendateien mitsichern** ein. Darunter stehen Anzahl und Größe der Dateien und ob welche fehlen. Fehlende Dateien können nicht mitgesichert werden. Der Schalter erscheint nur, wenn Ihr Projekt Dateien verknüpft.
 3. Klicken Sie auf **Jetzt sichern**.
 
-Am Ende steht **Gesichert als** mit dem Dateinamen. **Im Ordner anzeigen** öffnet den Ordner. Während die Sicherung läuft, können Sie diese mit **Abbrechen** stoppen.
+Am Ende erscheint unten rechts die Meldung **Gesichert als** mit dem Dateinamen. **Im Ordner anzeigen** öffnet den Ordner. Die Meldung bleibt, bis Sie diese schließen oder die Seite verlassen. Während die Sicherung läuft, können Sie diese mit **Abbrechen** stoppen.
 
 ## Automatisch sichern: täglich oder wöchentlich
 
-Unter **Automatik und Ordner** wählen Sie bei **Automatisch sichern** zwischen **Aus**, **Täglich** und **Wöchentlich**. Vorgewählt ist **Täglich**.
+Auf der Seite steht, wann Famtrace von selbst sichert. Klicken Sie dort auf **Ändern** und wählen Sie bei **Automatisch sichern** zwischen **Aus**, **Täglich** und **Wöchentlich**. Vorgewählt ist **Täglich**.
 
-Die automatische Sicherung läuft kurz nach dem Öffnen eines Projekts. Sie entsteht nur, wenn die letzte lange genug her ist und sich das Projekt seitdem geändert hat. Lassen Sie Famtrace tagelang offen, kommt dabei keine weitere dazu.
+Die automatische Sicherung läuft kurz nach dem Öffnen eines Projekts. Sie entsteht nur, wenn die letzte lange genug her ist und sich das Projekt seitdem geändert hat.
 
-:::caution[Ohne Bilder und Dokumente]
-Automatische Sicherungen enthalten keine Mediendateien. Sichern Sie von Hand mit Medien, wenn Sie neue Bilder oder Dokumente hinzugefügt haben.
-:::
+### Auch beim Schließen sichern
 
-Bei **Automatische Sicherungen behalten** wählen Sie 5, 10, 20 oder 50. Vorgewählt ist 10. Ältere automatische Sicherungen werden gelöscht. Manuelle Sicherungen löscht Famtrace nicht.
+Famtrace sichert außerdem, wenn Sie das Fenster schließen, das Projekt wechseln oder ein Update installieren und sich seit der letzten Sicherung etwas geändert hat. Haben Sie noch nicht gespeicherte Eingaben, fragt Famtrace zuerst danach. Während der Sicherung sehen Sie **Projekt wird gesichert…**. Mit **Ohne Sicherung schließen** warten Sie nicht. Schlägt die Sicherung fehl, wählen Sie **Trotzdem schließen** oder **Zur Sicherung**. Mit **Zur Sicherung** bleibt das Projekt offen und Sie können dort zum Beispiel einen anderen Ordner wählen. Das **×** bricht nur das Schließen ab.
+
+Der Schalter **Auch beim Schließen sichern** steht bei den Einstellungen der Automatik und ist eingeschaltet. Von einer beschädigten Projektdatei entsteht auch beim Schließen keine Sicherung.
+
+### Bilder und Dokumente einmal pro Woche
+
+Automatische Sicherungen enthalten keine Mediendateien. Verknüpft Ihr Projekt Dateien, können Sie bei den Einstellungen der Automatik **Einmal pro Woche mit Bildern und Dokumenten** einschalten. Darunter steht, wie groß die Dateien sind. Ist die letzte Sicherung mit Medien sieben Tage alt und hat sich das Projekt seitdem geändert, enthält die nächste automatische Sicherung beim Öffnen auch die Mediendateien. Beim Schließen sichert Famtrace nie mit Medien. Von den automatischen Sicherungen mit Medien bleiben die neuesten zwei erhalten.
+
+Gelingt die Sicherung mit Medien nicht, etwa weil der Platz nicht reicht, sichert Famtrace das Projekt ohne diese und zeigt das auf der Seite an.
+
+### Wie lange Sicherungen bleiben
+
+Bei **Automatische Sicherungen behalten** wählen Sie 5, 10, 20 oder 50. Vorgewählt ist 10. So viele der neuesten bleiben erhalten. Dazu kommt je die neueste der letzten vier Wochen und der letzten zwölf Monate. Die übrigen automatischen Sicherungen werden gelöscht. Manuelle Sicherungen löscht Famtrace nicht.
+
+Vor jeder Sicherung prüft Famtrace, ob die Projektdatei beschädigt ist. Ist sie es, entsteht keine neue Sicherung und keine ältere wird gelöscht. Was dann zu tun ist, steht unter [Projektdatei ist beschädigt](/famtrace/handbuch/einstellungen/probleme/#meldung-projektdatei-ist-beschädigt).
 
 ## Wo liegen die Sicherungen? Ordner wählen
 
-Anfangs liegen sie in Ihren Dokumenten im Ordner `Famtrace Backups`. Gibt es auf Ihrem Rechner keinen Dokumente-Ordner, weist Sie die Seite darauf hin, dass Sie zuerst einen Ordner wählen müssen.
+Anfangs liegen sie in Ihren Dokumenten im Ordner `Famtrace Backups`. Solange Sie keinen eigenen Ordner gewählt haben, fragt die Seite **Wohin soll Famtrace sichern?** und zeigt bei **Zurzeit:** diesen Ordner. Sie können ihn stehen lassen und auf **Jetzt sichern** klicken. Am sichersten ist ein anderes Laufwerk, zum Beispiel ein USB-Stick oder eine externe Festplatte. So bleiben Ihre Daten auch bei einem Defekt des Computers erhalten.
 
-1. Klicken Sie auf **Ordner wählen…**.
-2. Wählen Sie den neuen Ordner. Am sichersten ist ein anderes Laufwerk oder ein Cloud-Ordner.
+1. Klicken Sie auf **Anderen Ordner wählen…**.
+2. Wählen Sie den neuen Ordner.
 
-Mit **Standardordner** kehren Sie zum ursprünglichen Ordner zurück. Ordner und Automatik gelten für alle Projekte. Bereits vorhandene Sicherungen werden nicht verschoben.
+Danach steht der Ordner in einem Satz oben auf der Seite. Mit **Ordner ändern…** wählen Sie einen anderen, mit **Standardordner** kehren Sie zum ursprünglichen Ordner zurück. Ordner und Automatik gelten für alle Projekte. Bereits vorhandene Sicherungen werden nicht verschoben.
+
+Gibt es auf Ihrem Rechner keinen Dokumente-Ordner, erscheint **Jetzt sichern** erst, wenn Sie mit **Ordner wählen…** einen Ordner gewählt haben.
+
+## Hinweis: Sicherungen auf demselben Laufwerk
+
+Liegen die Sicherungen auf demselben Laufwerk wie das Projekt, gehen bei einem Defekt beide verloren. Famtrace weist auf der Seite **Sicherung** darauf hin und erinnert höchstens alle 30 Tage nach dem Öffnen eines Projekts daran. In der Meldung führt **Zur Sicherung** zur Seite, **Nicht mehr erinnern** schaltet die Meldung ab. Ohne Klick verschwindet sie nach 20 Sekunden. Lässt sich das Laufwerk nicht erkennen, erscheint kein Hinweis.
 
 ## Automatische Sicherung ist fehlgeschlagen
 
@@ -61,9 +79,22 @@ Unter **Vorhandene Sicherungen** stehen die Sicherungen dieses Projekts aus dem 
 Alles, was Sie seit dieser Sicherung geändert haben, ist danach nicht mehr im Projekt. Prüfen Sie Projektname und Datum in der Rückfrage.
 :::
 
-Famtrace sichert vorher den aktuellen Stand, ohne Mediendateien. Er steht in der Liste als **Vor dem Wiederherstellen**. Die letzten drei solchen Sicherungen bleiben erhalten. Wollen Sie zurück, stellen Sie diese wieder her. Gelingt das Sichern vorher nicht, wird nichts verändert.
+Famtrace sichert vorher den aktuellen Stand, ohne Mediendateien. Er steht in der Liste als **Vor dem Wiederherstellen**. Auch bevor Sie einen Import oder ein [Zusammenführen](/famtrace/handbuch/datenqualitaet/projekte-zusammenfuehren/) zurücknehmen, sichert Famtrace den Stand. Er steht als **Vor dem Zurücknehmen** in der Liste. Von beiden Arten zusammen bleiben die letzten drei erhalten. Wollen Sie zurück, stellen Sie diese wieder her. Gelingt das Sichern vorher nicht, wird nichts verändert. War das Projekt beschädigt, trägt dieser Eintrag den Zusatz **beschädigt** und lässt sich nicht wiederherstellen.
 
-Nach dem Wiederherstellen lässt sich ein früherer [GEDCOM-Import](/famtrace/handbuch/gedcom/erneut-importieren/) nicht mehr mit **Zurücknehmen** rückgängig machen.
+Nach dem Wiederherstellen lässt sich ein früherer [GEDCOM-Import](/famtrace/handbuch/gedcom/erneut-importieren/) nicht mehr mit **Rückgängig** zurücknehmen.
+
+## Wenn die Projektdatei beschädigt ist
+
+Meldet Famtrace eine beschädigte Projektdatei, zeigt die Seite **Sicherung** oben **Projekt wiederherstellen**. Famtrace prüft dann die Sicherungen dieses Projekts nacheinander, die neueste zuerst. Bei jeder steht in der Liste das Ergebnis:
+
+- **Wird geprüft…**: Die Prüfung läuft noch oder wartet. Bei großen Projekten dauert sie einige Zeit.
+- **Keine Schäden gefunden**: Die Sicherung lässt sich verwenden.
+- **Beschädigt**: Diese Sicherung lässt sich nicht wiederherstellen.
+- **Konnte nicht geprüft werden**: Zum Beispiel ist auf dem Laufwerk des Projekts nicht genug Platz. Die Sicherung muss deshalb nicht beschädigt sein.
+
+Stammt eine Sicherung von einer neueren Version oder ist die Datei nicht mehr da, steht das ebenfalls dort.
+
+Die neueste Sicherung ohne Schaden ist mit **Empfohlen** markiert. Klicken Sie oben auf **Wiederherstellen**. Änderungen, die Sie nach dem Zeitpunkt dieser Sicherung gemacht haben, fehlen danach. Gibt es keine unbeschädigte, wählen Sie **Andere Datei wiederherstellen…**, etwa für eine Sicherung auf einem anderen Laufwerk.
 
 ## Sicherung als neues Projekt öffnen, zum Beispiel auf einem neuen Rechner
 

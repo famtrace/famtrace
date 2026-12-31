@@ -2,7 +2,7 @@
 title: Verlauf
 description: So finden Sie die Personen wieder, die Sie zuletzt bearbeitet haben.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 ## Zuletzt bearbeitete Personen finden

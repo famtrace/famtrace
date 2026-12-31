@@ -32,13 +32,15 @@ Zitieren können Sie bei Personen, weiteren Namen, Ereignissen, Familien, Assozi
 5. Wählen Sie, wenn Sie wollen, eine **Qualität**: **unsicher/geschätzt**, **fragwürdig**, **sekundär** (aus zweiter Hand) oder **primär** (aus erster Hand).
 6. Klicken Sie auf **Hinzufügen**.
 
+Im Bereich **QUELLEN** der Personenseite wählen Sie außerdem bei **Gehört zu**, ob das Zitat die **Person (allgemein)** oder den Hauptnamen (**Name: …**) belegt. Die Auswahl steht über dem Zitat-Detail und lässt sich beim Bearbeiten ändern.
+
 Mit **Verknüpfung aufheben** entfernen Sie nur das Zitat. Die Quelle bleibt erhalten.
 
 ![Fenster Quelle hinzufügen mit Quellentitel, Zitat-Detail und Qualität](../../../../assets/handbook/quelle-hinzufuegen.png)
 
 ## Alle Quellen einer Person ansehen
 
-Der Bereich **QUELLEN** auf der Personenseite fasst alle Zitate der Person nach Quellen zusammen, auch die an ihren Ereignissen, Namen und Familien. Klicken Sie auf eine Quelle, um sie aufzuklappen. Direkt bearbeiten können Sie dort nur Zitate zur Person selbst. Bei Ereignissen und Familien führt Sie ein Pfeil an die richtige Stelle.
+Der Bereich **QUELLEN** auf der Personenseite fasst alle Zitate der Person nach Quellen zusammen, auch die an ihren Ereignissen, Namen und Familien. Klicken Sie auf eine Quelle, um sie aufzuklappen. Direkt bearbeiten können Sie dort Zitate zur Person selbst und zum Hauptnamen. Bei Zitaten mit **Name** steht der Name dabei. Zitate weiterer Namen bearbeiten Sie über die Karte **WEITERE NAMEN**. Bei Ereignissen und Familien führt Sie ein Pfeil an die richtige Stelle.
 
 ## Alles zu einer Quelle anzeigen
 
@@ -57,11 +59,11 @@ Die Zitate und Medien beider Quellen landen bei der verbleibenden Quelle. Direkt
 
 Doppelte Quellen schlagen Ihnen auch die [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) vor.
 
-## Unbenutzte Quellen entfernen: Einträge aktualisieren
+## Unbenutzte Quellen entfernen
 
-1. Klicken Sie in der Liste **Quellen** auf **Einträge aktualisieren**.
+1. Klicken Sie in der Liste **Quellen** auf **Unbenutzte Quellen entfernen**.
 2. Famtrace zeigt die Quellen, die nirgends zitiert werden. Einträge mit dem Hinweis **hat eigene Angaben** sind nicht angehakt.
-3. Prüfen Sie die Haken und klicken Sie auf den Knopf **Eintrag entfernen** oder **Einträge entfernen**.
+3. Prüfen Sie die Haken und klicken Sie auf den Knopf unten rechts, zum Beispiel **3 Quellen entfernen**.
 
 :::caution[Kein Rückgängig-Knopf]
 Das Fenster hat keinen Weg zurück. Prüfen Sie die Liste, bevor Sie Einträge entfernen.
@@ -72,5 +74,5 @@ Das Fenster hat keinen Weg zurück. Prüfen Sie die Liste, bevor Sie Einträge e
 Klicken Sie in der Zeile auf das Papierkorb-Symbol und bestätigen Sie.
 
 :::caution[Zitate werden mitgelöscht]
-Löschen Sie eine Quelle, verschwinden auch alle ihre Zitate. Famtrace nennt vorher die Zahl.
+Löschen Sie eine Quelle, verschwinden auch alle ihre Zitate. Famtrace nennt vorher die Zahl. Die Quelle kommt mit ihnen in den [Papierkorb](/famtrace/handbuch/datenqualitaet/papierkorb/).
 :::
