@@ -7,24 +7,24 @@
       "size": 30138809
     },
     "mac": {
-      "version": "0.15.1",
-      "file": "Famtrace_0.15.1_universal.dmg",
-      "size": 77805231
+      "version": "0.16.0",
+      "file": "Famtrace_0.16.0_universal.dmg",
+      "size": 80694764
     },
     "deb": {
-      "version": "0.15.1",
-      "file": "Famtrace_0.15.1_amd64.deb",
-      "size": 41977938
+      "version": "0.16.0",
+      "file": "Famtrace_0.16.0_amd64.deb",
+      "size": 43659168
     },
     "rpm": {
-      "version": "0.15.1",
-      "file": "Famtrace-0.15.1-1.x86_64.rpm",
-      "size": 42000210
+      "version": "0.16.0",
+      "file": "Famtrace-0.16.0-1.x86_64.rpm",
+      "size": 43681797
     },
     "appimage": {
-      "version": "0.15.1",
-      "file": "Famtrace_0.15.1_amd64.AppImage",
-      "size": 117017080
+      "version": "0.16.0",
+      "file": "Famtrace_0.16.0_amd64.AppImage",
+      "size": 118471160
     }
   }
 }
