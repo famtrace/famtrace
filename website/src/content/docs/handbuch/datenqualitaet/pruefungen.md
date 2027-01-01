@@ -93,7 +93,7 @@ Zwillinge und andere Mehrlinge meldet Famtrace beim Geschwisterabstand nicht, we
 | Zirkel in der Abstammung | Eine Person ist ihr eigener Vorfahr. |
 | Elternteil und Kind zugleich | Eine Person ist in derselben Familie Partner und Kind. |
 | Mit sich selbst verheiratet | Beide Partner sind dieselbe Person. |
-| Mehrere leibliche Elternpaare | Ein Kind ist in mehreren Familien als leiblich eingetragen. |
+| Mehrere leibliche Elternpaare | Ein Kind ist in mehreren Familien als leiblich eingetragen. Die Beziehungsart ändern Sie beim Kind mit dem Stift im Kasten **Eltern**. |
 
 ## Hinweise zu Medien
 

@@ -52,6 +52,8 @@ Zu jedem weiteren Namen können Sie eine Quelle angeben. Mehr dazu steht unter [
 
 Der Rufname ist der Vorname, mit dem jemand im Alltag angesprochen wurde. Tragen Sie alle Vornamen bei **Vorname(n)** ein und den Rufnamen zusätzlich bei **Rufname**. Steht er so bei den Vornamen, ist er in der Überschrift der Personenseite unterstrichen. Das gilt für ganze Wörter und Bindestrichnamen: „Karl“ wird in „Karl-Heinz“ nicht unterstrichen.
 
+Beim GEDCOM-Import liest Famtrace den Rufnamen auch aus einem Sternchen direkt hinter dem Vornamen, wie es webtrees schreibt: Aus `John Paul*` werden die Vornamen `John Paul` mit dem Rufnamen `Paul`. Beim Export schreibt Famtrace das Sternchen an diesen Namen wieder.
+
 Ein Spitzname ist dagegen eine andere Form wie `Hans` für Johannes. Er steht im ganzen Namen in Anführungszeichen. Der ganze Name setzt sich in dieser Reihenfolge zusammen: Titelpräfix, Vornamen, Spitzname, Namenspräfix, Nachname, Titelsuffix.
 
 ## Unbekannte Namensteile

@@ -83,7 +83,7 @@ Unter **Autor** tragen Sie Name, Anschrift, E-Mail und Telefon ein. Die Angaben 
 
 ## Zusätzliche Felder (Ereignisse und Medien)
 
-Unter **Ereignisse** blenden Sie **Zusatzbezeichnung**, **Konfession**, **Ursache**, **Alter** und **Sperrvermerk** ein. Unter **Medien** gibt es den **Sperrvermerk**.
+Unter **Ereignisse** blenden Sie **Zusatzbezeichnung**, **Konfession**, **Ursache**, **Alter**, **Zuständige Stelle** und **Sperrvermerk** ein. Unter **Medien** gibt es den **Sperrvermerk**.
 
 ## Eigene Ereignisarten und Zusatzfelder (Eigene Tags)
 

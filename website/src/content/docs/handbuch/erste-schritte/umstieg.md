@@ -36,6 +36,9 @@ Viele Programme speichern zusätzliche Angaben, die nicht zum GEDCOM-Standard ge
 Wie viel Famtrace über die Eigenheiten weiß, ist von Programm zu Programm verschieden. Prüfen Sie Ihre Daten deshalb nach.
 
 - Bekannte Zusatzangaben übernimmt Famtrace in passende Felder. Bei Legacy wird zum Beispiel aus „Never Married“ die Angabe „Anzahl Ehen: 0“.
+- Ist in Legacy bei einer Bestattung der Schalter für die Feuerbestattung gesetzt, bleibt es eine **Bestattung** mit Datum und Ort. Famtrace gibt ihr die Art **Feuerbestattung**.
+- Was Sie in Legacy als privat markiert haben, erhält den Sperrvermerk **privat**.
+- Haben Sie solche Daten schon früher importiert, stellt Famtrace das Projekt beim Öffnen um.
 - Selbst benannte Ereignisse ordnen Sie im Schritt **Ereignisse zuordnen** zu. Später geht das auch unter **Bereinigen** mit **Eigene Ereignisse richtig einordnen**.
 - Unbekannte Zusatzangaben stehen bei Personen und Familien unter **Weitere Felder**.
 

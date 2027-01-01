@@ -45,12 +45,28 @@ Heirat und Scheidung gehören zu einem Paar. Sie erfassen beides auf der Familie
 | **Datum** | wann es war, siehe [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/) |
 | **Ort** | wo es war, siehe [Orte und Karten](/famtrace/handbuch/quellen/orte-und-karten/) |
 | **Beschreibung** | freier Text. Bei Beruf und Konfession steht hier stattdessen ein Feld mit Vorschlägen aus dem [Register](/famtrace/handbuch/quellen/register/) |
-| **Notizen** | längere Anmerkungen |
+| **Notizen** | längere Anmerkungen, das Feld wächst mit dem Text |
 | **Adresse** | Straße, Ort, Telefon und so weiter. Die Felder öffnen Sie mit **+ Adresse hinzufügen**. Beim Wohnort und bei einer schon erfassten Adresse sind sie gleich offen |
 
-Hinter **Weitere Felder anzeigen** finden Sie zusätzliche Angaben wie **Zusatzbezeichnung**, **Konfession**, **Ursache**, **Alter** und **Sperrvermerk**. Manche davon sind je nach Ereignisart sofort sichtbar, zum Beispiel **Todesursache** beim Tod. Wie Sie das Alter schreiben, steht unter [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
+Hinter **Weitere Felder anzeigen** finden Sie zusätzliche Angaben wie **Zusatzbezeichnung**, **Konfession**, **Ursache**, **Alter**, **Zuständige Stelle** und **Sperrvermerk**. Manche davon sind je nach Ereignisart sofort sichtbar, zum Beispiel **Todesursache** beim Tod. Wie Sie das Alter schreiben, steht unter [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
 
-Weiter unten hängen Sie [Quellen](/famtrace/handbuch/quellen/quellen-und-zitate/), [Medien](/famtrace/handbuch/quellen/medien/) und [Paten oder Trauzeugen](/famtrace/handbuch/personen/paten-und-trauzeugen/) an.
+Weiter unten hängen Sie [Quellen](/famtrace/handbuch/quellen/quellen-und-zitate/), [Medien](/famtrace/handbuch/quellen/medien/) und [Paten oder Trauzeugen](/famtrace/handbuch/personen/paten-und-trauzeugen/) an. Abschrift, Notiz und Scans eines [Quellenzitats](/famtrace/handbuch/quellen/quellen-und-zitate/#eine-quelle-zitieren) stehen im Lebenslauf unter der Quellenzeile, das Datum des Eintrags in der Zeile selbst.
+
+## Art wählen, zum Beispiel Feuerbestattung
+
+Bei manchen Ereignissen wählen Sie im Formular unter **Art** eine nähere Bezeichnung. Bei der **Bestattung** sind das die **Erdbestattung** und die **Feuerbestattung**. Das Ereignis behält Datum und Ort und heißt im Lebenslauf dann wie die gewählte Art. Eine andere Bezeichnung tragen Sie über **sonstige …** ein.
+
+Wenn Sie eine Bestattung neu erfassen, ist **Erdbestattung** schon ausgewählt. Ein Klick darauf hebt die Auswahl auf. Eine Bestattung ohne Angabe der Art, zum Beispiel aus einem Import, heißt weiterhin **Bestattung**.
+
+Die **Einäscherung** ist eine eigene Ereignisart. Sie nehmen diese, wenn Sie die Einäscherung selbst mit Datum und Ort festhalten möchten.
+
+## Adoption: Wer hat adoptiert?
+
+Bei der Ereignisart **Adoption** wählen Sie unter **Adoptiert von** zwischen **beiden** und einem der beiden Elternteile. Zur Wahl stehen die bei der Person eingetragenen Eltern. Hat die Person mehrere Elternpaare, wählen Sie zuerst die **Familie**. Familien, in denen das Kind als adoptiert eingetragen ist, stehen vorn.
+
+Ein zweiter Klick auf die gewählte Angabe hebt sie wieder auf. Ohne eingetragene Eltern fehlt das Feld. Wie Sie Eltern eintragen, steht unter [Unbekannte Eltern](/famtrace/handbuch/personen/unbekannte-eltern/).
+
+Im Lebenslauf steht unter der Adoption dann **durch** und der Name. Ein Klick auf den Namen öffnet die Person. Die Angabe steht auch im GEDCOM-Export und wird beim Import übernommen.
 
 ## Ereignis ändern
 

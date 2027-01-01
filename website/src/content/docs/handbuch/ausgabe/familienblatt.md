@@ -76,12 +76,12 @@ Bei **Orte** wählen Sie **Nur der Ortsname** oder **Mit Kreis und Land**. Mit K
 
 ## Autor angeben
 
-In der Gruppe **Autor** können Sie Ihren Namen mit Anschrift und Kontakt auf das Blatt setzen. Mehr dazu unter [Autor in Berichten angeben](/famtrace/handbuch/ausgabe/autor/).
+In der Gruppe **Autor** können Sie Ihren Namen mit Anschrift und Kontakt auf das Blatt setzen, auf Wunsch auch am unteren Rand jeder Seite. Mehr dazu unter [Autor in Berichten angeben](/famtrace/handbuch/ausgabe/autor/).
 
 ## Familiengruppenblatt drucken oder als PDF speichern
 
 1. Klicken Sie auf **Drucken / Als PDF speichern**.
-2. Wählen Sie im Druckfenster Ihren Drucker oder das Speichern als PDF.
+2. Wählen Sie im Druckfenster Ihren Drucker oder das Speichern als PDF. Unter Linux ist als Papierformat A4 vorgewählt.
 
 Gedruckt wird nur das Blatt. Es ist immer hell, auch wenn Famtrace dunkel dargestellt wird.
 

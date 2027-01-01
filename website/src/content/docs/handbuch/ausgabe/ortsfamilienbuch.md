@@ -102,6 +102,8 @@ Ein Bild erscheint nur bei Personen, die der Datenschutz vollständig zeigt. Med
 
 In der Gruppe **Verzeichnisse am Ende** wählen Sie Register für **Familiennamen**, **Orte**, **Berufe**, **Quellen** und **Alle Personen**. Mit dem Schalter schalten Sie ein Register ein oder aus. Zum Umsortieren ziehen Sie es an eine andere Stelle oder nutzen die Pfeiltasten.
 
+Mit **Jedes Verzeichnis auf neuer Seite beginnen** startet jedes Verzeichnis oben auf einer eigenen Seite. Ohne Haken folgen die Verzeichnisse direkt aufeinander.
+
 ## Datenschutz und Schutzfristen
 
 Bei **Lebende Personen schützen?** wählen Sie, was bei lebenden Personen erscheint:
@@ -129,7 +131,7 @@ So entscheidet Famtrace:
 - Ohne jedes Datum gilt eine Person als lebend, wenn ein Partner oder Kind als lebend erkennbar ist.
 - Kürzlich verstorben ist, wer innerhalb der Todesfrist gestorben ist.
 - Heiraten innerhalb der Heiratsfrist erscheinen nur mit Jahr.
-- Datensätze mit Sperrvermerk **vertraulich** oder **privat** bleiben immer draußen.
+- Datensätze mit Sperrvermerk **vertraulich** oder **privat** bleiben immer draußen. Das gilt auch für Personen und Familien, die Sie in Legacy Family Tree als privat markiert haben.
 
 **Todesursache, Notizen, Adoption und Vaterschaft weglassen** gilt für geschützte Personen und ist angehakt.
 

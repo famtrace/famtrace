@@ -26,8 +26,8 @@ Sie können auch beim Kind beginnen. Klicken Sie auf **+ Mutter verknüpfen** od
 
 Vielleicht nennt das Kirchenbuch einen mutmaßlichen Vater. Schreiben Sie das als Vermerk zur Familie, ohne eine Person zu verknüpfen.
 
-1. Zeigen Sie mit der Maus auf die Zeile **Vater unbekannt**.
-2. Klicken Sie auf den Stift **Beziehung und Vermerk bearbeiten**.
+1. Öffnen Sie das Kind.
+2. Klicken Sie unter **FAMILIE** oben im Kasten **Eltern** auf den Stift **Beziehung und Vermerk bearbeiten**.
 3. Schreiben Sie den Text in **Vermerk zum fehlenden Vater**, zum Beispiel `angebl. Johann Weber, Knecht`.
 4. Klicken Sie auf **Speichern**.
 
@@ -37,7 +37,7 @@ Bei einer unbekannten Mutter heißt das Feld **Vermerk zur fehlenden Mutter**. F
 
 Ein fehlender Eintrag zur Heirat heißt in Famtrace nur, dass nichts bekannt ist. Wissen Sie, dass keine Ehe bestand, halten Sie das fest.
 
-1. Öffnen Sie den Dialog **Beziehung und Vermerk bearbeiten**. Sind beide Eltern bekannt, öffnen Sie ihn mit einem Rechtsklick auf die Partnerzeile.
+1. Öffnen Sie den Dialog **Beziehung und Vermerk bearbeiten** mit dem Stift in der Partnerzeile oder mit einem Rechtsklick darauf.
 2. Wählen Sie bei **Beziehung** **nicht verheiratet** statt **offen**.
 3. Klicken Sie auf **Speichern**.
 
@@ -68,5 +68,39 @@ Vom bekannten Elternteil aus geht es auch: Zeigen Sie in seiner Familie auf die 
 :::caution[Nicht den großen Knopf verwenden]
 **+ Partner verknüpfen** unten auf der Karte legt eine zusätzliche Familie an. Die Kinder bekommen dadurch keinen zweiten Elternteil.
 :::
+
+## Weitere Eltern eintragen
+
+Manchmal hat ein Kind zwei Elternpaare. Ein Beispiel: Die Mutter und ihr Ehemann stehen schon beim Kind, der leibliche Vater ist aber ein anderer Mann.
+
+1. Öffnen Sie das Kind.
+2. Klicken Sie unter **FAMILIE** auf **+ Weitere Eltern**.
+3. Wählen Sie den **Vater** und die **Mutter**. Die bekannte Mutter ist schon eingetragen. Ein Platz darf leer bleiben.
+4. Wählen Sie bei **Das Kind ist bei diesen Eltern** zwischen **leiblich**, **adoptiert** und **Pflegekind**.
+5. Wählen Sie bei **Die Eltern waren** zwischen **offen** und **nicht verheiratet**.
+6. Prüfen Sie bei **Bisherige Eltern**, wie das Kind dort eingetragen ist. Ändern Sie zum Beispiel **leiblich** auf **adoptiert**.
+7. Klicken Sie auf **Speichern**.
+
+Hat das Paar schon eine Familie, kommt das Kind dort hinzu. Es entsteht keine zweite Familie für dasselbe Paar.
+
+Der Stammbaum zeigt je Kind ein Elternpaar und folgt dabei den leiblichen Eltern.
+
+## Beziehungsart ändern
+
+1. Öffnen Sie das Kind.
+2. Klicken Sie oben im Kasten **Eltern** auf den Stift **Beziehung und Vermerk bearbeiten**.
+3. Wählen Sie bei **Das Kind ist bei diesen Eltern** die passende Angabe.
+4. Klicken Sie auf **Speichern**.
+
+Ist ein Kind in zwei Familien als leiblich eingetragen, erscheint auf der Personenseite und unter den Prüfungen der Hinweis [Mehrere leibliche Elternpaare](/famtrace/handbuch/datenqualitaet/pruefungen/). Er verschwindet, sobald Sie eine der beiden Familien auf **adoptiert** oder **Pflegekind** stellen.
+
+## Alten Vermerk löschen
+
+Der Vermerk bleibt stehen, wenn Sie den Elternteil später verknüpfen. Brauchen Sie den alten Vermerk nicht mehr, löschen Sie ihn so:
+
+1. Öffnen Sie einen der beiden Eltern.
+2. Klicken Sie in der Partnerzeile auf den Stift **Beziehung und Vermerk bearbeiten**.
+3. Leeren Sie das Feld **Vermerk zum fehlenden Partner**.
+4. Klicken Sie auf **Speichern**.
 
 Wie Sie eine falsche Verknüpfung wieder lösen, steht unter [Partner und Kinder](/famtrace/handbuch/personen/partner-und-kinder/).

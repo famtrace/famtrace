@@ -1,30 +1,30 @@
 {
-  "version": "0.16.0",
+  "version": "0.17.0",
   "downloads": {
     "windows": {
-      "version": "0.16.0",
-      "file": "Famtrace_0.16.0_x64-setup.exe",
-      "size": 30138809
+      "version": "0.17.0",
+      "file": "Famtrace_0.17.0_x64-setup.exe",
+      "size": 31508755
     },
     "mac": {
-      "version": "0.16.0",
-      "file": "Famtrace_0.16.0_universal.dmg",
-      "size": 80694764
+      "version": "0.17.0",
+      "file": "Famtrace_0.17.0_universal.dmg",
+      "size": 83656836
     },
     "deb": {
-      "version": "0.16.0",
-      "file": "Famtrace_0.16.0_amd64.deb",
-      "size": 43659168
+      "version": "0.17.0",
+      "file": "Famtrace_0.17.0_amd64.deb",
+      "size": 45262694
     },
     "rpm": {
-      "version": "0.16.0",
-      "file": "Famtrace-0.16.0-1.x86_64.rpm",
-      "size": 43681797
+      "version": "0.17.0",
+      "file": "Famtrace-0.17.0-1.x86_64.rpm",
+      "size": 45287835
     },
     "appimage": {
-      "version": "0.16.0",
-      "file": "Famtrace_0.16.0_amd64.AppImage",
-      "size": 118471160
+      "version": "0.17.0",
+      "file": "Famtrace_0.17.0_amd64.AppImage",
+      "size": 119958008
     }
   }
 }

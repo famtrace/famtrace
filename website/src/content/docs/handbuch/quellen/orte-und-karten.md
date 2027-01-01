@@ -31,7 +31,7 @@ Tippen Sie nur Text ein und wählen nichts aus, steht er beim Ereignis, ist aber
 
 1. Klicken Sie in der Seitenleiste auf **Orte** und dann auf **+ Neuer Ort**.
 2. Geben Sie den Namen ein.
-3. Ergänzen Sie nach Bedarf **Sprache**, Namensvarianten, Koordinaten, **Notizen**, Quellen und Medien.
+3. Ergänzen Sie nach Bedarf **Postleitzahl**, **Ortsart** (zum Beispiel `Stadt`), **Sprache**, Namensvarianten, Koordinaten, **Notizen**, Quellen und Medien.
 4. Klicken Sie auf **Speichern**.
 
 Bei **Sprache** steht ein kurzer genormter Code, zum Beispiel `de` für Deutsch.
@@ -41,6 +41,12 @@ Gibt es den Namen schon, legt Famtrace keinen zweiten Ort an. Koordinaten und No
 :::
 
 Ändern Sie später den Namen eines Ortes, ändert er sich bei allen verknüpften Ereignissen mit.
+
+## Weitere Angaben aus der Datei
+
+Manche GEDCOM-Dateien, zum Beispiel aus webtrees, bringen mehr zu einem Ort mit, als in den Feldern steht. Öffnen Sie den Ort, dann sehen Sie diese Angaben unter **Weitere Angaben aus der Datei**: übergeordnete Orte mit Art und Zeitraum, Einwohner, Amtlicher Gemeindeschlüssel, Maidenhead-Kennung, weitere Postleitzahlen, Ortsarten und Namen. Angaben, die schon in einem Feld oder bei den Namensvarianten stehen, wiederholt Famtrace dort nur, wenn ein Zeitraum dabei ist.
+
+Dieser Abschnitt lässt sich nur lesen. Gibt es nichts Weiteres, erscheint er nicht. Die Maidenhead-Kennung ist eine kurze Kennung für ein Feld auf der Weltkarte, zum Beispiel `JN48`.
 
 ## Frühere und fremdsprachige Ortsnamen: Namensvarianten
 

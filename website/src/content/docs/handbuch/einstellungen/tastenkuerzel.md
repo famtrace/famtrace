@@ -99,7 +99,9 @@ In der [Schnellwahl](/famtrace/handbuch/erste-schritte/oberflaeche/) wählen Sie
 | Einträge im Lebenslauf | Entf | Eintrag löschen, mit Rückfrage |
 | Personenliste, Ansicht „Liste + Person“ | Pfeil hoch und runter | durch die Liste gehen |
 | Personenliste, Ansicht „Liste + Person“ | Eingabetaste, Esc | in die Person springen, zurück zur Liste |
-| Reiter der Person in dieser Ansicht | Pfeil links und rechts, Pos1, Ende | Reiter wechseln |
+| Liste der Familien, Ansicht „Liste + Familie“ | Pfeil hoch und runter | durch die Liste gehen |
+| Liste der Familien, Ansicht „Liste + Familie“ | Eingabetaste, Esc | in die Familie springen, zurück zur Liste |
+| Reiter der Person oder Familie in diesen Ansichten | Pfeil links und rechts, Pos1, Ende | Reiter wechseln |
 | Feld **Geschlecht** | M, W, D, U | männlich, weiblich, divers, unbekannt |
 | Seite **Verlauf**, Suchfeld | Pfeiltasten, Eingabetaste | Person wählen und öffnen |
 | Seite **Papierkorb** | Pfeil hoch und runter, Pos1, Ende | Eintrag wählen |

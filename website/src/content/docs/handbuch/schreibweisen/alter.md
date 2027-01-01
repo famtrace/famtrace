@@ -14,6 +14,8 @@ In Urkunden steht oft ein Alter, zum Beispiel „gestorben im Alter von 4 Jahren
 
 Soll das Feld immer sichtbar sein, öffnen Sie **Einstellungen**, dann **Ereignisse**, und schalten Sie bei **Optionale Felder anzeigen** den Eintrag **Alter** ein. Ist schon ein Alter eingetragen, erscheint das Feld von selbst.
 
+Bei der Heirat gibt es außerdem zwei Felder, eines für jeden Partner. Sie sind immer sichtbar. Bei anderen Familienereignissen erscheinen sie wie das Feld **Alter**.
+
 Neben dem Feld sitzt ein kleines „i“. Es zeigt Ihnen eine kurze Liste der Schreibweisen.
 
 ## Jahre, Monate, Wochen und Tage

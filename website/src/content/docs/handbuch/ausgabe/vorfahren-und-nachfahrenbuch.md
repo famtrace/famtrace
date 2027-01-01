@@ -52,6 +52,8 @@ Bei **Ereignisse** und über **Je Ereignisart festlegen…** wählen Sie, ob und
 
 In dieser Gruppe wählen Sie Verzeichnisse für **Familiennamen**, **Orte**, **Berufe** und **Quellen**.
 
+Mit **Jedes Verzeichnis auf neuer Seite beginnen** startet jedes Verzeichnis oben auf einer eigenen Seite. Ohne Haken folgen die Verzeichnisse direkt aufeinander.
+
 ## Titelseite und Dateiname
 
 In dieser Gruppe nehmen Sie mit **Autor angeben** Ihren Namen mit Anschrift und Kontakt ins Buch auf, siehe [Autor in Berichten angeben](/famtrace/handbuch/ausgabe/autor/). Auch der [Dateiname](#dateiname) steht hier.

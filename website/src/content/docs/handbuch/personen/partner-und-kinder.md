@@ -26,6 +26,8 @@ Suchen Sie immer zuerst. So vermeiden Sie doppelte Personen.
 
 Hat das Kind schon eine Elternfamilie, fehlt dort aber ein Elternteil, siehe [Unbekannte Eltern und uneheliche Kinder](/famtrace/handbuch/personen/unbekannte-eltern/).
 
+Hat ein Kind weitere Eltern, zum Beispiel einen leiblichen Vater neben dem Ehemann der Mutter, steht der Weg unter [Weitere Eltern eintragen](/famtrace/handbuch/personen/unbekannte-eltern/).
+
 ## Partner und Kinder verknüpfen
 
 1. Öffnen Sie die Person.
@@ -38,15 +40,44 @@ Hat das Kind schon eine Elternfamilie, fehlt dort aber ein Elternteil, siehe [Un
 
 Famtrace lehnt unmögliche Verbindungen ab. Niemand kann mit sich selbst verheiratet oder sein eigener Vorfahr sein.
 
+## Die Liste der Familien
+
+In der Seitenleiste öffnet **Familien** die Liste aller Paare. Die Suche findet eine Familie über jeden der beiden Partner. Sie können **Nachname, Vorname** oder **Vorname Nachname** eingeben, auch nur den Nachnamen oder den Vornamen.
+
+Mit **Sortiert nach** wählen Sie, ob die Liste nach dem Namen von **Mann** oder **Frau** geordnet ist. Die Buchstaben am Rand richten sich danach. Hat der gewählte Partner keinen Nachnamen oder fehlt er, zählt der Nachname des anderen.
+
+Wie bei den Personen gibt es drei Ansichten: **Tabelle**, **Karten** und **Liste + Familie**.
+
+Die **Tabelle** zeigt jedes Paar mit Bild, oben der Partner, nach dem sortiert ist. Daneben stehen Datum und Ort der Heirat.
+
+### Liste + Familie
+
+Links stehen die Paare, oben in jeder Zeile der Partner, nach dem sortiert ist. Am Ende der Zeile steht das Jahr der Heirat. Hat ein Partner mehrere Ehen, folgt auf seinen Namen die Nummer der Ehe, zum Beispiel **II.**
+
+![Ansicht Liste + Familie: links die Paare, rechts die gewählte Familie mit ihren Registern](../../../../assets/handbook/liste-und-familie.png)
+
+Rechts erscheint die gewählte Familie in vier Registern.
+
+| Register | Inhalt |
+| --- | --- |
+| **Familie** | das Paar mit Heirat und weiteren Partnern, die Kinder, weitere Felder und Kennungen |
+| **Chronik** | Ereignisse der Familie |
+| **Belege** | Hinweise, Quellen und Medien |
+| **Notizen** | Notizen zur Familie |
+
+Klicken Sie bei einem Partner auf den Knopf einer anderen Familie, wechselt die Auswahl links zu ihr. Das offene Register bleibt dabei erhalten. Ein Klick auf eine Person öffnet die Personenseite.
+
+Mit Pfeil auf und ab gehen Sie durch die Liste, mit der Eingabetaste in die Familie und mit Esc zurück. Ein Doppelklick in der Liste oder **Ganze Seite** öffnet die volle Familienseite. Zum Löschen klicken Sie daneben auf den Papierkorb.
+
 ## Die Familienseite
 
 Klicken Sie bei Eltern oder Partner auf den kleinen Pfeil **Familie ansehen**. Die Familienseite zeigt das Paar, die **CHRONIK** mit den Ereignissen der Familie, die Kinder, Notizen, Quellen und Medien.
 
-Die Gruppen der Familienseite ordnen Sie mit dem Knopf **Seite anordnen** neben **Löschen** oder mit einem Rechtsklick auf eine Überschrift an. Sie ändern die Reihenfolge, verteilen die Gruppen auf zwei Spalten oder blenden sie aus. Die Gruppe mit dem Paar ist immer sichtbar. Die Anordnung gilt für alle Familien. Das funktioniert wie auf der Personenseite, siehe [Seite anordnen](/famtrace/handbuch/personen/person-bearbeiten/).
-
 Eine Familie können Sie auch unter **Familien** mit **+ Neue Familie** anlegen. Es öffnet sich ein Fenster. Nach dem **Speichern** sehen Sie die neue Familienseite.
 
-Die Suche in der Liste **Familien** findet eine Familie über jeden der beiden Partner. Sie können **Nachname, Vorname** oder **Vorname Nachname** eingeben, auch nur den Nachnamen oder den Vornamen.
+### Familienseite anordnen
+
+Die Gruppen der Familienseite ordnen Sie mit dem Knopf **Seite anordnen** neben **Löschen** oder mit einem Rechtsklick auf eine Überschrift an. Sie ändern die Reihenfolge, verteilen die Gruppen auf zwei Spalten oder blenden sie aus. Die Gruppe mit dem Paar ist immer sichtbar. Die Anordnung gilt für alle Familien. Das funktioniert wie auf der Personenseite, siehe [Seite anordnen](/famtrace/handbuch/personen/person-bearbeiten/#seite-anordnen).
 
 ### Wer steht links, wer rechts?
 
@@ -70,7 +101,12 @@ Zwischen den Partnern sehen Sie die Ringe ⚭ nur, wenn eine Heirat eingetragen 
 1. Öffnen Sie die Familienseite.
 2. Klicken Sie zwischen den Partnern auf **+ Heirat**.
 3. Wählen Sie bei **Art der Heirat** **standesamtlich** oder **kirchlich**.
-4. Tragen Sie Datum und Ort ein und klicken Sie auf **Speichern**.
+4. Tragen Sie Datum und Ort ein.
+5. Nennt die Urkunde das Alter der Partner, tragen Sie es in die beiden Altersfelder ein. Sie tragen den Vornamen des Partners. Wie Sie das Alter schreiben, steht unter [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
+6. Bei **Zuständige Stelle** halten Sie fest, wer die Heirat beurkundet hat, zum Beispiel ein Standesamt oder eine Pfarrei.
+7. Klicken Sie auf **Speichern**.
+
+In der **CHRONIK** der Familie stehen beide Alter und die Stelle in der Zeile der Heirat. Im Lebenslauf einer Person steht das Alter des Partners hinter seinem Namen, das eigene Alter bei den übrigen Angaben.
 
 Für die zweite Trauung desselben Paares klicken Sie bei **CHRONIK** auf **+ Eintrag hinzufügen** und wählen als **Typ** **Eheschließung**. Legen Sie dafür keine zweite Familie an.
 
@@ -106,3 +142,14 @@ Heben Sie bei einem Kind die Verknüpfung zum Vater auf, fehlt er in der ganzen 
 :::
 
 Wollen Sie bei einem Kind die **Beziehung** ändern, heben Sie seine Verknüpfung auf und verknüpfen Sie es neu.
+
+## Notiz zu einer Verbindung
+
+Zu der Verbindung eines Kindes mit seinen Eltern und zu einer Partnerschaft halten Sie eine Notiz fest, zum Beispiel `Lebten ab 1810 getrennt.`
+
+1. Öffnen Sie die Person.
+2. Klicken Sie unter **FAMILIE** auf den Stift **Beziehung und Vermerk bearbeiten**, oben im Kasten **Eltern** oder in der Partnerzeile.
+3. Schreiben Sie den Text in **Notiz**.
+4. Klicken Sie auf **Speichern**.
+
+Die Notiz steht danach im Kasten unter **Notiz:**. Beim Partner hat jede der beiden Personen ihre eigene Notiz. Die Karte zeigt nur die der geöffneten Person, die Seite der Familie zeigt die Notizen beider Partner. Notizen zu Verbindungen aus einer GEDCOM-Datei werden übernommen und beim Export wieder geschrieben.

@@ -44,6 +44,12 @@ Manche Angaben können mehrfach vorkommen, zum Beispiel **Wohnort / Aufenthalt**
 
 Klicken Sie in der Übersicht auf **Weitere Felder anzeigen**. Unter den Namensfeldern erscheint **Notiz zum Namen**. Eine ausgefüllte Notiz ist immer sichtbar. Hier halten Sie fest, was nur den Namen betrifft, zum Beispiel die Schreibweise in einer Quelle. Alles andere gehört in die **NOTIZEN** der Person. Notizen am Namen aus einer GEDCOM-Datei erscheinen hier.
 
+## Notizen zur Person
+
+Unter **NOTIZEN** schreiben Sie auf, was Sie zur Person festhalten möchten. Famtrace speichert den Text, sobald Sie das Feld verlassen.
+
+In der Ansicht **Liste + Person** finden Sie das Feld im Register **Notizen**. Darunter stehen unter **NOTIZEN AN EREIGNISSEN** die Notizen, die Sie bei einzelnen Ereignissen eingetragen haben. Ein Klick darauf öffnet das Ereignis.
+
 ## Rufname, Spitzname, Titel und „von“ eintragen
 
 Manche Namensfelder sind ausgeblendet. Klicken Sie in der Übersicht auf **Weitere Felder anzeigen**. Dann erscheinen:
@@ -95,6 +101,15 @@ Die Übersicht zeigt den Hauptnamen. Andere Namen sammeln Sie unter **WEITERE NA
 5. Fügen Sie bei Bedarf eine [Quelle](/famtrace/handbuch/quellen/quellen-und-zitate/) hinzu und klicken Sie auf **Speichern**.
 
 Ein weiterer Name lässt sich mit dem Hauptnamen tauschen. Zeigen Sie mit der Maus auf die Zeile und klicken Sie auf das Symbol **Als Hauptname übernehmen**. Im Dialog eines Namens gibt es dafür einen Knopf mit demselben Namen, der auch Ihre Änderungen im Dialog speichert. Der bisherige Hauptname steht danach unter **WEITERE NAMEN**, auch die Namensart wird getauscht. Die Quellenangaben des Namens stehen danach bei den Quellen der Person. Die Notiz zum Namen bleibt bei ihrem Namen. Mit **Rückgängig** in der Meldung nehmen Sie den Tausch zurück. Ein Name ohne Vornamen und Nachnamen kann nicht Hauptname werden.
+
+## Aliase: verknüpfte Duplikate
+
+Unter **ALIASE (DUPLIKAT-VERKNÜPFUNG)** verbinden Sie zwei Einträge, die Sie als Alias führen möchten, ohne sie zusammenzuführen.
+
+1. Klicken Sie auf **+ Alias verknüpfen**.
+2. Suchen Sie die andere Person, wählen Sie diese aus und klicken Sie auf **Verknüpfen**.
+
+Ein Klick auf die Person öffnet ihre Seite. Um die Verbindung zu lösen, zeigen Sie auf die Zeile, klicken Sie auf **Verknüpfung aufheben** und bestätigen Sie. Beide Personen bleiben erhalten. Möchten Sie aus zwei Einträgen einen machen, siehe [Dubletten zusammenführen](/famtrace/handbuch/datenqualitaet/dubletten/).
 
 ## Referenznummern und Kennungen
 

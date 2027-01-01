@@ -32,6 +32,7 @@ Famtrace merkt sich, was beim letzten Import in der Datei stand. So kann es unte
 - Nur Sie haben etwas geändert: Ihre Angabe bleibt.
 - Neue Personen, Familien und Quellen werden angelegt.
 - Quellenangaben und Notizen an Namen, die ein früherer Import noch nicht übernommen hat, werden ergänzt. Das gilt auch für weitere Angaben am Namen, die Famtrace nur für den Export aufbewahrt. Rufnamen (`_RUFNAME`) werden ebenso ergänzt.
+- Steht bei früher importierten Personen noch ein Sternchen für den Rufnamen bei den Vornamen (`John Paul*`), wird es entfernt und der Name als **Rufname** eingetragen, sofern Sie die Person nicht geändert haben.
 - Von Ihnen gelöschte Datensätze bleiben gelöscht, solange die Datei sie nicht geändert hat.
 
 ## Wann fragt Famtrace nach?

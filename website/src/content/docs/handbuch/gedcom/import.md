@@ -151,6 +151,24 @@ Unter den Fragen klappen Sie auf, was Sie nicht entscheiden müssen:
 
 Erkennt Famtrace die Datei als neuere Fassung eines früheren Imports, steht das schon im Schritt **Datei**. Dann übernimmt Famtrace Änderungen aus der Datei selbst, wenn Sie die Angabe seit dem letzten Import nicht bearbeitet haben. Gibt es nichts zu entscheiden, geschieht das sofort. Sonst zeigt der Vergleich die Fälle, die Sie klären müssen. Mehr dazu unter [Datei erneut importieren](/famtrace/handbuch/gedcom/erneut-importieren/).
 
+## Angaben zu Orten
+
+Dateien aus webtrees und anderen Programmen nach der deutschen GEDCOM-Vereinbarung (GEDCOM-L) bringen oft mehr zu Orten mit, etwa Postleitzahl, Ortsart, Einwohnerzahl, amtliche Kennungen oder übergeordnete Orte. Famtrace übernimmt diese Angaben. Postleitzahl, Ortsart, Koordinaten, Notiz, GOV-Kennung und Namensvarianten füllen die leeren Felder des Ortes. Alles Übrige bleibt beim Ort erhalten und steht beim Export wieder in der Datei.
+
+Die Platzhalter `@P.N.` und `@N.N.` von webtrees bedeuten, dass der Vorname oder der Nachname unbekannt ist. Famtrace lässt das Feld dann leer.
+
+## Angaben zu Archiven
+
+Nennt die Datei zu einer Quelle ein Archiv, übernimmt Famtrace dessen Namen, Anschrift, Kontaktangaben und Notiz sowie die Signatur der Quelle. Das gilt auch, wenn das Archiv direkt bei der Quelle steht. Weitere Archive einer Quelle bleiben ebenfalls erhalten. Haben Sie die Archive einer Quelle geändert, lässt ein erneuter Import Ihre Änderungen stehen. Sie finden alles beim Bearbeiten der [Quelle](/famtrace/handbuch/quellen/quellen-und-zitate/#archive-einer-quelle).
+
+Haben Sie die Datei mit einer früheren Version von Famtrace importiert, ergänzt Famtrace die Anschriften beim Öffnen des Projekts aus den Daten, die beim Import aufbewahrt wurden. Die Signatur kommt erst dazu, wenn Sie die [Datei erneut importieren](/famtrace/handbuch/gedcom/erneut-importieren/). Einen erneuten Import brauchen auch Archive, die direkt bei der Quelle stehen, und Archive, deren Name in der Datei für zwei verschiedene Archive vorkommt.
+
+## Quellenangaben als Text
+
+Manche Programme schreiben eine Quellenangabe als Text direkt zur Person, Familie oder zum Ereignis, ohne eigene Quelle. Famtrace legt für jeden unterschiedlichen Text eine Quelle an und verknüpft die Angaben damit. Ist der Text lang oder hat er mehrere Zeilen, wird sein Anfang zum Titel, und der ganze Text steht in den Notizen der Quelle. Nennt die Datei eine Quelle mit genau diesem Titel, gehört die Angabe zu ihr.
+
+Haben Sie die Datei mit einer früheren Version von Famtrace importiert, ergänzt ein [erneuter Import](/famtrace/handbuch/gedcom/erneut-importieren/) diese Quellen.
+
 ## Nach dem Import
 
 Am Ende steht **Fertig. Ihre Daten sind im Projekt.** Darunter sehen Sie, wie viele Personen und Familien dazugekommen sind, und was Sie jetzt noch tun können:

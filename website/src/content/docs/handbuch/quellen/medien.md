@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Medien sind Fotos, gescannte Dokumente und Weblinks. Sie können diese an Personen, Familien, Ereignisse, Orte und Quellen hängen.
+Medien sind Fotos, gescannte Dokumente und Weblinks. Sie können diese an Personen, Familien, Ereignisse, Orte und Quellen hängen. Auch ein [Quellenzitat](/famtrace/handbuch/quellen/quellen-und-zitate/#eine-quelle-zitieren) kann Scans tragen. In der Medienliste zählt jedes solche Zitat als Verknüpfung.
 
 ## Werden meine Dateien kopiert?
 

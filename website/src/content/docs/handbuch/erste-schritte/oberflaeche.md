@@ -50,13 +50,18 @@ Ist Ihnen die Schrift zu klein, ändern Sie die [Größe der Oberfläche](/famtr
 Oben rechts über jeder Seite Ihres Projekts steht **Hilfe**. Ein Klick darauf oder die Taste F1 öffnet rechts die Seite dieses Handbuchs, die zur Ansicht passt. Das geht auch ohne Internet.
 
 - Wechseln Sie die Ansicht, wechselt die Hilfe mit. Beim GEDCOM-Import zeigt sie den aktuellen Schritt und erklärt die Frage, die gerade offen ist.
-- Wählen Sie selbst eine Seite, über die Suche oder einen Verweis, bleibt sie stehen. So können Sie einer Anleitung über mehrere Ansichten folgen. Ein Klick auf **Passend zu dieser Seite** führt zurück.
+- Wählen Sie selbst eine Seite, über die Suche oder einen Verweis, bleibt sie stehen. So können Sie einer Anleitung über mehrere Ansichten folgen. Zurück führt ein Klick auf **Passend zu dieser Seite** oder, wenn über dem Text ein Weg steht, auf eine seiner Stufen.
+- Passt mehr als eine Erklärung zu Ihrer Stelle, steht als Überschrift über dem Text der Weg dorthin, zum Beispiel **Eintrag hinzufügen › Datum**. Ein Klick auf eine frühere Stufe zeigt die Erklärung zum ganzen Fenster oder zur Seite, ein Klick auf die letzte Stufe führt zurück zum Feld.
 - **Hilfe durchsuchen …** sucht im ganzen Handbuch.
 - Ein Klick auf ein Bild vergrößert es.
 - **Im Browser öffnen** zeigt die Seite im Online-Handbuch.
 - **Alle Themen** öffnet das ganze Handbuch in Ihrem Browser. Dafür brauchen Sie Internet. Das ganze Handbuch erreichen Sie auch vom Startbildschirm.
 
-Mit F1, mit dem Kreuz oder mit Esc, solange Sie in der Hilfe arbeiten, schließen Sie sie wieder. Auf dem Startbildschirm öffnet F1 das Handbuch im Browser.
+Mit F1, mit dem Kreuz oder mit Esc, solange Sie in der Hilfe arbeiten, schließen Sie die Hilfe wieder.
+
+F1 geht auch auf dem Startbildschirm und in geöffneten Fenstern. Die Hilfe steht dann rechts neben dem Fenster, und Sie können beides nebeneinander benutzen. Viele Fenster, zum Beispiel die **Einstellungen** oder das Ereignisformular, haben oben neben dem Kreuz einen Knopf mit einem Fragezeichen. Er öffnet die Erklärung zu diesem Fenster. Mit Strg+Tab wechseln Sie zwischen Fenster und Hilfe.
+
+Die Hilfe richtet sich danach, womit Sie zuletzt gearbeitet haben. Haben Sie zuletzt eine Karte, ein Feld, ein Register oder ein Fenster angeklickt oder mit der Tastatur erreicht, zeigt sie den Abschnitt dazu, sonst die Seite zur Ansicht. Ist die Hilfe schon offen und arbeiten Sie an einer anderen Stelle, springt F1 zum Abschnitt für diese Stelle. Gibt es nichts Neues zu zeigen, schließt F1 die Hilfe.
 
 Die Hilfe gibt es nur auf Deutsch.
 
